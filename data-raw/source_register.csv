@@ -1,0 +1,6 @@
+source,asset,role,reference
+MapHub,Linha_1.geojson,station and track geometry,Author map export
+MapHub,Linha_2_fase_1.geojson,station and track geometry,Author map export
+OpenStreetMap,nova_suica.osm,station and local track,https://www.openstreetmap.org/way/403955211
+OpenStreetMap,nova_suica.osm,station node,https://www.openstreetmap.org/node/12214028261
+Model,R/service_spec.R,operating assumptions,BH prototype and user scenario

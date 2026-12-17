@@ -1,0 +1,7 @@
+.DS_Store
+.Rhistory
+.Rproj.user/
+output/current/
+output/future/
+output/feed/
+output/validation/

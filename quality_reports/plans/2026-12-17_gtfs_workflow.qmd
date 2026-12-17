@@ -1,0 +1,22 @@
+---
+title: "GTFS segmentation and shared agent workflow"
+status: COMPLETED
+---
+
+## Objective
+
+Incorporate spatial segmentation, GTFS auditing, operational specifications and source records.
+Adapt the shared Codex/Claude workflow from the São Paulo repository to the BH project.
+
+## Steps
+
+1. Preserve existing inputs and inspect current feed generation.
+2. Segment the track at station projections and export segment diagnostics.
+3. Separate operational assumptions and source records.
+4. Audit GTFS references, geometry distances, calendars and transfers.
+5. Import shared skills and rules with BH-specific context and Portuguese/English discovery.
+6. Rebuild both scenarios and the combined feed, run tests and validate with MobilityData.
+
+## Assumptions
+
+Keep the user-defined dates, routes, speed and transfer estimates. No remote changes or commits.
