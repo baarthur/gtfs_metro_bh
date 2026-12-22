@@ -1,7 +1,37 @@
+# Estado local do sistema e do R.
 .DS_Store
 .Rhistory
+.RData
+.Ruserdata
 .Rproj.user/
-output/current/
-output/future/
-output/feed/
-output/validation/
+/Rplots.pdf
+
+# Caches descartáveis de execução e preview.
+/_targets/
+.quarto/
+**/*.quarto_ipynb
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# Ferramentas baixadas e experimentos locais (fontes de testes continuam no Git).
+/tools/*.jar
+/tests/local/
+/tests/*.Rout
+/tests/*.Rout.fail
+/output/local/
+
+# Saídas temporárias; relatórios úteis são arquivados em quality_reports/.
+/output/build/
+/output/validation/
+/output/audit/
+/output/panel_analysis/
+/output/*.log
+
+# Pastas do gerador antigo e ZIP experimental, preservado apenas localmente.
+/output/current/
+/output/future/
+/output/feed/
+/output/metro_bh_202512.zip
+
+# Não ignorar testes/fixtures, quality_reports/ nem output/releases/.

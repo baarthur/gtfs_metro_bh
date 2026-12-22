@@ -1,0 +1,21 @@
+{
+  "R": "R version 4.6.1 (2026-06-24)",
+  "platform": "aarch64-apple-darwin23",
+  "external": {
+    "GEOS": "3.13.0",
+    "GDAL": "3.8.5",
+    "proj.4": "9.5.1",
+    "GDAL_with_GEOS": "true",
+    "USE_PROJ_H": "true",
+    "PROJ": "9.5.1"
+  },
+  "packages": {
+    "targets": "1.12.0",
+    "sf": "1.1.4",
+    "dplyr": "1.2.1",
+    "purrr": "1.2.2",
+    "lwgeom": "0.2.16",
+    "digest": "0.6.39",
+    "jsonlite": "2.0.0"
+  }
+}

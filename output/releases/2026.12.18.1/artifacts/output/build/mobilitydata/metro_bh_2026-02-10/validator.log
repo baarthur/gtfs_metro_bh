@@ -1,0 +1,186 @@
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.runner.ValidationRunner run
+INFO: VersionInfo: VersionInfo{currentVersion=Optional[6.0.0], latestReleaseVersion=Optional.empty}
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.runner.ValidationRunner run
+INFO: validation config:
+ValidationRunnerConfig{gtfsSource=file:///Users/baarthur/projects/gtfs_metro_bh/output/metro_bh.zip, outputDirectory=output/build/mobilitydata/metro_bh_2026-02-10, storageDirectory=Optional.empty, validationReportFileName=report.json, htmlReportFileName=report.html, systemErrorsReportFileName=system_errors.json, numThreads=1, countryCode=BR, dateForValidation=2026-02-10, prettyJson=false, skipValidatorUpdate=true}
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.runner.ValidationRunner run
+INFO: validators:
+Single-entity validators
+	GtfsShape: GtfsShapeLatLonValidator 
+	GtfsFrequency: GtfsFrequencyEndRangeValidator 
+	GtfsCalendar: GtfsCalendarEndRangeValidator 
+	GtfsFareTransferRule: FareTransferRuleDurationLimitTypeValidator FareTransferRuleTransferCountValidator 
+	GtfsFareProduct: GtfsFareProductCurrencyAmountValidator 
+	GtfsTrip: GtfsTripMixedCaseValidator 
+	GtfsFeedInfo: FeedContactValidator FeedExpirationDateValidator FeedServiceDateValidator GtfsFeedInfoEndRangeValidator 
+	GtfsRoute: GtfsRouteMixedCaseValidator RouteColorContrastValidator RouteNameValidator 
+	GtfsPathway: BidirectionalExitGateValidator GtfsPathwayMixedCaseValidator PathwayLoopValidator 
+	GtfsBookingRules: BookingRulesEntityValidator GtfsBookingRulesMixedCaseValidator 
+	GtfsStopTime: GtfsStopTimeEndRangeValidator StopTimesGeographyIdPresenceValidator StopTimesShapeDistTraveledPresenceValidator 
+	GtfsAttribution: AttributionWithoutRoleValidator 
+	GtfsAgency: GtfsAgencyMixedCaseValidator 
+	GtfsLevel: GtfsLevelMixedCaseValidator 
+	GtfsStop: GtfsStopLatLonValidator GtfsStopMixedCaseValidator LocationTypeSingleEntityValidator StopNameValidator StopRequiredLocationValidator 
+	GtfsLocationGroups: GtfsLocationGroupsMixedCaseValidator 
+	GtfsNetwork: GtfsNetworkMixedCaseValidator 
+	GtfsTimeframe: GtfsTimeframeEndRangeValidator TimeframeStartAndEndTimeValidator 
+	GtfsFareMedia: FareMediaNameValidator 
+Single-file validators
+	GtfsShapeTableContainer: ShapeIncreasingDistanceValidator SingleShapePointValidator 
+	GtfsTimeframeTableContainer: TimeframeOverlapValidator 
+	GtfsStopTableContainer: ParentStationValidator 
+	GtfsTransferTableContainer: TransferStopIdsConditionalValidator 
+	GtfsStopTimeTableContainer: MissingTripEdgeValidator StopTimeArrivalAndDepartureTimeValidator StopTimeIncreasingDistanceValidator TimepointTimeValidator 
+	GtfsRouteTableContainer: DuplicateRouteNameValidator 
+	GtfsFareMediaTableContainer: DuplicateFareMediaValidator 
+	GtfsAgencyTableContainer: AgencyConsistencyValidator 
+	GtfsFrequencyTableContainer: OverlappingFrequencyValidator 
+Multi-file validators
+	BikesAllowanceValidator BlockTripsWithOverlappingStopTimesValidator DateTripsValidator ExpiredCalendarValidator FareAttributeAgencyIdValidator GtfsAttributionAgencyIdForeignKeyValidator GtfsAttributionRouteIdForeignKeyValidator GtfsAttributionTripIdForeignKeyValidator GtfsFareAttributeAgencyIdForeignKeyValidator GtfsFareLegRuleFareProductIdForeignKeyValidator GtfsFareLegRuleFromAreaIdForeignKeyValidator GtfsFareLegRuleFromTimeframeGroupIdForeignKeyValidator GtfsFareLegRuleNetworkIdForeignKeyValidator GtfsFareLegRuleToAreaIdForeignKeyValidator GtfsFareLegRuleToTimeframeGroupIdForeignKeyValidator GtfsFareProductFareMediaIdForeignKeyValidator GtfsFareRuleContainsIdForeignKeyValidator GtfsFareRuleDestinationIdForeignKeyValidator GtfsFareRuleFareIdForeignKeyValidator GtfsFareRuleOriginIdForeignKeyValidator GtfsFareRuleRouteIdForeignKeyValidator GtfsFareTransferRuleFareProductIdForeignKeyValidator GtfsFareTransferRuleFromLegGroupIdForeignKeyValidator GtfsFareTransferRuleToLegGroupIdForeignKeyValidator GtfsFrequencyTripIdForeignKeyValidator GtfsPathwayFromStopIdForeignKeyValidator GtfsPathwayToStopIdForeignKeyValidator GtfsRouteAgencyIdForeignKeyValidator GtfsRouteNetworkNetworkIdForeignKeyValidator GtfsRouteNetworkRouteIdForeignKeyValidator GtfsStopAreaAreaIdForeignKeyValidator GtfsStopAreaStopIdForeignKeyValidator GtfsStopLevelIdForeignKeyValidator GtfsStopParentStationForeignKeyValidator GtfsStopTimeDropOffBookingRuleIdForeignKeyValidator GtfsStopTimeLocationGroupIdForeignKeyValidator GtfsStopTimePickupBookingRuleIdForeignKeyValidator GtfsStopTimeStopIdForeignKeyValidator GtfsStopTimeTripIdForeignKeyValidator GtfsTransferFromRouteIdForeignKeyValidator GtfsTransferFromStopIdForeignKeyValidator GtfsTransferFromTripIdForeignKeyValidator GtfsTransferToRouteIdForeignKeyValidator GtfsTransferToStopIdForeignKeyValidator GtfsTransferToTripIdForeignKeyValidator GtfsTripRouteIdForeignKeyValidator GtfsTripServiceIdForeignKeyValidator GtfsTripShapeIdForeignKeyValidator LocationHasStopTimesValidator MatchingFeedAndAgencyLangValidator MissingCalendarAndCalendarDateValidator MissingFeedInfoValidator MissingLevelIdValidator MissingStopsFileValidator NetworkIdConsistencyValidator PathwayDanglingGenericNodeValidator PathwayEndpointTypeValidator PathwayReachableLocationValidator RouteAgencyIdValidator ShapeToStopMatchingValidator ShapeUsageValidator StopTimeTravelSpeedValidator StopZoneIdValidator TimeframeServiceIdForeignKeyValidator TransfersInSeatTransferTypeValidator TransfersStopTypeValidator TransfersTripReferenceValidator TranslationFieldAndReferenceValidator TripAndShapeDistanceValidator TripUsabilityValidator TripUsageValidator UrlConsistencyValidator 
+
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.GtfsFeedLoader loadAndValidate_aroundBody0
+INFO: Loading in 1 threads
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for agency.txt agency_lang: size = 1, lookup count = 1, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for routes.txt agency_id: size = 1, lookup count = 2, hits = 50.00%, misses = 50.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for routes.txt route_color: size = 2, lookup count = 2, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for routes.txt route_text_color: size = 0, lookup count = 2, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for routes.txt network_id: size = 0, lookup count = 2, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for feed_info.txt feed_lang: size = 1, lookup count = 1, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for feed_info.txt default_lang: size = 0, lookup count = 1, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for feed_info.txt feed_start_date: size = 1, lookup count = 1, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for feed_info.txt feed_end_date: size = 1, lookup count = 1, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stops.txt zone_id: size = 0, lookup count = 26, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stops.txt parent_station: size = 1, lookup count = 26, hits = 96.15%, misses = 3.85%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stops.txt level_id: size = 0, lookup count = 26, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for shapes.txt shape_id: size = 16, lookup count = 3464, hits = 99.54%, misses = 0.46%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for trips.txt route_id: size = 2, lookup count = 26, hits = 92.31%, misses = 7.69%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for trips.txt service_id: size = 13, lookup count = 26, hits = 50.00%, misses = 50.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for trips.txt block_id: size = 0, lookup count = 26, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for trips.txt shape_id: size = 16, lookup count = 26, hits = 38.46%, misses = 61.54%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt trip_id: size = 26, lookup count = 390, hits = 93.33%, misses = 6.67%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt arrival_time: size = 78, lookup count = 390, hits = 80.00%, misses = 20.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt departure_time: size = 78, lookup count = 390, hits = 80.00%, misses = 20.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt stop_id: size = 25, lookup count = 390, hits = 93.59%, misses = 6.41%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt location_group_id: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt location_id: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt stop_headsign: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt start_pickup_drop_off_window: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt end_pickup_drop_off_window: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt pickup_booking_rule_id: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for stop_times.txt drop_off_booking_rule_id: size = 0, lookup count = 390, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for frequencies.txt start_time: size = 6, lookup count = 66, hits = 90.91%, misses = 9.09%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for frequencies.txt end_time: size = 6, lookup count = 66, hits = 90.91%, misses = 9.09%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for calendar.txt start_date: size = 5, lookup count = 13, hits = 61.54%, misses = 38.46%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for calendar.txt end_date: size = 5, lookup count = 13, hits = 61.54%, misses = 38.46%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for transfers.txt from_stop_id: size = 4, lookup count = 12, hits = 66.67%, misses = 33.33%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for transfers.txt to_stop_id: size = 4, lookup count = 12, hits = 66.67%, misses = 33.33%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for transfers.txt from_trip_id: size = 0, lookup count = 12, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for transfers.txt to_trip_id: size = 0, lookup count = 12, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for transfers.txt from_route_id: size = 0, lookup count = 12, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for transfers.txt to_route_id: size = 0, lookup count = 12, hits = 100.00%, misses = 0.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for calendar_dates.txt service_id: size = 2, lookup count = 2, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.table.CsvFileLoader logFieldCacheStats
+INFO: Cache for calendar_dates.txt date: size = 2, lookup count = 2, hits = 0.00%, misses = 100.00%
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.performance.MemoryUsageRegister registerMemoryUsage
+INFO: Memory usage registered for key: GtfsFeedLoader.loadTables Max: 4.00 GiB Total: 260.00 MiB Free: 113.76 MiB Used: 146.24 MiB Diff: -101.76 MiB
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.performance.MemoryUsageRegister registerMemoryUsage
+INFO: Memory usage registered for key: GtfsFeedLoader.executeMultiFileValidators Max: 4.00 GiB Total: 260.00 MiB Free: 104.39 MiB Used: 155.61 MiB Diff: -9.38 MiB
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.performance.MemoryUsageRegister registerMemoryUsage
+INFO: Memory usage registered for key: org.mobilitydata.gtfsvalidator.table.GtfsFeedLoader.loadAndValidate Max: 4.00 GiB Total: 260.00 MiB Free: 104.39 MiB Used: 155.61 MiB Diff: -112.06 MiB
+Dec 18, 2026 5:55:19 PM org.mobilitydata.gtfsvalidator.performance.MemoryUsageRegister registerMemoryUsage
+INFO: Memory usage registered for key: ValidationRunner.run Max: 4.00 GiB Total: 260.00 MiB Free: 103.46 MiB Used: 156.54 MiB Diff: -142.19 MiB
+SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+Dec 18, 2026 5:55:20 PM org.mobilitydata.gtfsvalidator.runner.ValidationRunner printSummary
+SEVERE: 
+----------------------------------------------------------------------------------------
+| Validators that were skipped because the data used by the validator is absent.       |
+----------------------------------------------------------------------------------------
+   StopTimesShapeDistTraveledPresenceValidator
+   GtfsAttributionAgencyIdForeignKeyValidator
+   GtfsAttributionRouteIdForeignKeyValidator
+   GtfsAttributionTripIdForeignKeyValidator
+   GtfsFareAttributeAgencyIdForeignKeyValidator
+   GtfsFareLegRuleFareProductIdForeignKeyValidator
+   GtfsFareLegRuleFromAreaIdForeignKeyValidator
+   GtfsFareLegRuleFromTimeframeGroupIdForeignKeyValidator
+   GtfsFareLegRuleToAreaIdForeignKeyValidator
+   GtfsFareLegRuleToTimeframeGroupIdForeignKeyValidator
+   GtfsFareProductFareMediaIdForeignKeyValidator
+   GtfsFareRuleContainsIdForeignKeyValidator
+   GtfsFareRuleDestinationIdForeignKeyValidator
+   GtfsFareRuleFareIdForeignKeyValidator
+   GtfsFareRuleOriginIdForeignKeyValidator
+   GtfsFareRuleRouteIdForeignKeyValidator
+   GtfsFareTransferRuleFareProductIdForeignKeyValidator
+   GtfsFareTransferRuleFromLegGroupIdForeignKeyValidator
+   GtfsFareTransferRuleToLegGroupIdForeignKeyValidator
+   GtfsPathwayFromStopIdForeignKeyValidator
+   GtfsPathwayToStopIdForeignKeyValidator
+   GtfsRouteNetworkNetworkIdForeignKeyValidator
+   GtfsRouteNetworkRouteIdForeignKeyValidator
+   GtfsStopAreaAreaIdForeignKeyValidator
+   GtfsStopAreaStopIdForeignKeyValidator
+   GtfsStopLevelIdForeignKeyValidator
+   GtfsStopTimeDropOffBookingRuleIdForeignKeyValidator
+   GtfsStopTimeLocationGroupIdForeignKeyValidator
+   GtfsStopTimePickupBookingRuleIdForeignKeyValidator
+   GtfsTransferFromRouteIdForeignKeyValidator
+   GtfsTransferFromTripIdForeignKeyValidator
+   GtfsTransferToRouteIdForeignKeyValidator
+   GtfsTransferToTripIdForeignKeyValidator
+Dec 18, 2026 5:55:20 PM org.mobilitydata.gtfsvalidator.runner.ValidationRunner printSummary
+INFO: Validation took 0.204 seconds
+
+Dec 18, 2026 5:55:20 PM org.mobilitydata.gtfsvalidator.runner.ValidationRunner printSummary
+INFO: agency.txt	1
+calendar.txt	13
+calendar_dates.txt	2
+feed_info.txt	1
+frequencies.txt	66
+routes.txt	2
+shapes.txt	3464
+stop_times.txt	390
+stops.txt	26
+transfers.txt	12
+trips.txt	26

@@ -1,0 +1,11 @@
+# CSVs originais das coletas mantêm os bytes usados no manifesto SHA-256.
+data-raw/painel/round_*.csv -text whitespace=cr-at-eol
+
+# Snapshots finalizados são imutáveis, inclusive suas convenções de whitespace.
+output/releases/** -text -whitespace
+
+# HTML renderizado inclui bibliotecas de terceiros; não aplicar lint de whitespace.
+quality_reports/plans/*.html -whitespace
+
+# Diagnósticos históricos preservam os bytes documentados em SHA256SUMS.
+quality_reports/validation/** -text -whitespace

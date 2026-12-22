@@ -1,0 +1,20 @@
+{
+  "local_checks": {
+    "python": {
+      "status": 0,
+      "output": "GTFS products, references, date boundaries, holidays and route windows OK"
+    },
+    "audit": {
+      "status": 0,
+      "output": "GTFS audit tests OK"
+    },
+    "dwell": {
+      "status": 0,
+      "output": "Dwell tests OK"
+    },
+    "scenarios": {
+      "status": 0,
+      "output": "Scenario validation and release immutability/recovery tests OK"
+    }
+  }
+}

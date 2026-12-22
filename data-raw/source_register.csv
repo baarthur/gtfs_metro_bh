@@ -4,3 +4,10 @@ MapHub,Linha_2_fase_1.geojson,station and track geometry,Author map export
 OpenStreetMap,nova_suica.osm,station and local track,https://www.openstreetmap.org/way/403955211
 OpenStreetMap,nova_suica.osm,station node,https://www.openstreetmap.org/node/12214028261
 Model,R/service_spec.R,operating assumptions,BH prototype and user scenario
+Governo de Minas,R/service_spec.R,Novo Eldorado: abertura pública em 10/02/2026; gratuidade em 10 e 11/02,https://www.mg.gov.br/pro-brumadinho/noticias/governo-de-minas-inaugura-estacao-novo-eldorado-do-metro-da-rmbh
+Governo de Minas,R/service_spec.R,L2: inauguração em 03/07/2026 e fases de operação,https://www.mg.gov.br/planejamento/noticias/governo-de-minas-inaugura-estacoes-nova-suica-e-amazonas-da-linha-2-do-metro-marco-na-mobilidade-para-belo-horizonte
+Metrô BH,R/service_spec.R,L2 comercial parcial desde 01/10/2026,https://www.metrobh.com.br/metro-bh-inicia-operacao-comercial-na-estacao-amazonas-nesta-quinta-feira/
+Metrô BH via ANPTrilhos,R/service_spec.R,L2 diária desde 01/11/2026; fechamentos pontuais excluídos por decisão de escopo,https://anptrilhos.org.br/linha-2-do-metro-bh-inicia-operacao-comercial-plena/
+Hoje em Dia,R/service_spec.R,L1 em Nova Suíça diária; L2 inicial 15 minutos e exclusão de feriados,https://www.hojeemdia.com.br/minas/proximas-tres-estac-es-da-linha-2-do-metro-de-bh-devem-ser-entregues-ate-o-fim-de-2027-1.1133867
+Metrô BH,R/service_spec.R,Corroboração posterior de L2 aos domingos em novembro de 2026,https://www.metrobh.com.br/metro-bh-tera-operacao-especial-para-o-enem-e-mudancas-na-circulacao-dos-trens/
+User model decision,R/release_spec.R,L2 representada desde 04/07; rede atual até 2027 e expansão completa em 01/01/2028; consultado 18/12/2026,quality_reports/plans/2026-12-18_releases_historicas_futuras.qmd

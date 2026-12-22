@@ -1,0 +1,40 @@
+---
+title: "Higiene de arquivos locais e preservação de diagnósticos"
+date: 2026-12-22
+status: COMPLETED
+lang: pt-BR
+---
+
+## Objetivo
+
+Ignorar binários, caches, resultados temporários e experimentos locais, preservando
+fontes, testes reproduzíveis, fixtures, releases e relatórios úteis ao histórico.
+Limpeza autorizada pelo usuário, sem commit, publicação ou mudança de hipóteses.
+
+## Etapas
+
+1. Atualizar `.gitignore` com padrões específicos para saídas locais; não ignorar
+   genericamente `tests/`, `quality_reports/`, `data-raw/` ou `output/releases/`.
+2. Arquivar os relatórios de `output/validation/` e as auditorias de `output/audit/`
+   em `quality_reports/validation/legacy_before_targets/`, registrando origem e hashes.
+3. Remover somente `.DS_Store` fora de releases e as pastas legadas `output/current/`,
+   `output/future/`, `output/feed/`, após conferir que contêm apenas tabelas GTFS geradas.
+4. Preservar caches/saídas do pipeline atual e os ZIPs existentes. Ignorar o ZIP
+   experimental `output/metro_bh_202512.zip`, sem apagar o arquivo do usuário.
+5. Documentar convenções para novos testes locais e verificar regras de inclusão,
+   arquivos arquivados, integridade da release e checks funcionais de leitura.
+
+## Verificação
+
+Usar `git check-ignore`, `git diff --check`, checksums dos arquivos movidos e da
+release existente, além do teste Python e do teste de importação dos painéis.
+Não regenerar feeds: a limpeza afeta apenas organização, caches e documentação.
+
+## Resultado
+
+Arquivados 12 diagnósticos com checksums e contexto; removidas 30 tabelas legadas
+e dois `.DS_Store`. Regras conferidas em 10 caminhos locais ignorados e 98 caminhos
+de fontes, histórico e produtos mantidos, incluindo toda a release. Seus 84 checksums
+permanecem válidos; os 12 checksums do arquivo histórico também. Testes Python e
+importação dos painéis aprovados. A visualização manual gerou somente o preview local,
+sem alterar `tests/plot.png`. Não houve rebuild de feeds, commit ou publicação.

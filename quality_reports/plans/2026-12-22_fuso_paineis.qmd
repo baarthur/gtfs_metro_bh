@@ -1,0 +1,49 @@
+---
+title: "Correção de fuso e referência GTFS dos painéis"
+date: 2026-12-22
+status: COMPLETED
+lang: pt-BR
+---
+
+## Objetivo e escopo
+
+Corrigir a interpretação de timestamps UTC e usar o feed principal na análise
+espacial dos painéis. Pedido autorizado pelo usuário. Preservar CSVs originais,
+hipóteses operacionais, feeds e a edição finalizada de 18/12.
+Os problemas de empacotamento dos relatórios não serão modificados nesta etapa.
+
+## Contexto
+
+`read_panel_round()` aceita um timestamp terminado em `Z`, mas o interpreta como
+horário local. `panel_distances()` usa por padrão o ZIP legado, que o pipeline não
+atualiza mais. A nova referência é `output/metro_bh.zip`.
+
+## Etapas
+
+1. Implementar parser explícito para horário local, offset `-03:00` e UTC `Z`,
+   convertendo os instantes para `America/Sao_Paulo` e rejeitando formatos desconhecidos.
+2. Alterar a referência padrão para o feed principal e falhar de forma clara se
+   a viagem de referência não existir.
+3. Acrescentar testes de equivalência de instantes, mudança de data UTC/local,
+   previsões relativas/absolutas, formatos inválidos e viagem ausente.
+4. Reexecutar testes de importação e análise das coletas existentes. Conferir
+   preservação dos feeds e checksums da release; registrar resultados efetivos.
+5. Atualizar documentação, memória e pendências sem publicar ou fazer commit.
+
+## Verificação
+
+Rodar `Rscript tests/test_panel_import.R`, a análise dos painéis e
+`python3 tests/check_feed.py`. Recalcular resumos e comparar os CSVs de análise
+com a referência anterior quando disponível. Não regenerar GTFS ou a release no diretório principal: o build completo será
+verificado somente em cópia temporária isolada. A alteração está restrita ao
+leitor e à seleção do feed usado pela análise.
+
+## Resultado
+
+Testes de importação/fuso/referência aprovados, incluindo ausência do ZIP legado
+no diretório de teste e erro explícito quando falta a viagem. O build completo
+terminou em cópia temporária isolada: 39 targets executados; canônico em seis
+referências, sem erros. Os CSVs de pares (786 linhas) e resumo (96 linhas) ficaram
+idênticos aos anteriores, com 693 pares utilizáveis. Feeds do diretório principal
+e os 84 checksums da release de 18/12 permaneceram intactos. Os relatórios variáveis
+e a inclusão de arquivos residuais continuam pendentes, fora do escopo autorizado.

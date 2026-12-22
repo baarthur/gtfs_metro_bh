@@ -1,0 +1,9 @@
+"product","date","code","severity","total_notices"
+"metro_bh.zip","2026-02-10","trip_coverage_not_active_for_next7_days","WARNING",1
+"metro_bh.zip","2026-07-03","expired_calendar","WARNING",2
+"metro_bh.zip","2026-07-03","trip_coverage_not_active_for_next7_days","WARNING",1
+"metro_bh.zip","2026-07-06","expired_calendar","WARNING",3
+"metro_bh.zip","2026-07-06","trip_coverage_not_active_for_next7_days","WARNING",1
+"metro_bh.zip","2026-10-01","expired_calendar","WARNING",6
+"metro_bh.zip","2026-11-01","expired_calendar","WARNING",9
+"metro_bh_future.zip","2028-01-01",,,0

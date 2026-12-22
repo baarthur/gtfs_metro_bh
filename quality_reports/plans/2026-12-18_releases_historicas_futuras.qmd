@@ -1,0 +1,204 @@
+---
+title: "Releases históricas e futuras do GTFS Metrô BH"
+date: 2026-12-18
+status: COMPLETED
+lang: pt-BR
+---
+
+## Objetivo e escopo autorizado
+
+Gerar releases reproduzíveis, com versões históricas e projetadas, calendários por
+linha/fase, pipeline `{targets}` e pacote local pronto para distribuição no GitHub.
+O usuário autorizou a implementação. Commit, push e publicação remota não fazem
+parte desta execução. Os arquivos de origem e as alterações locais serão preservados.
+
+A organização final será de **dois produtos**: `metro_bh.zip` para 2026–2027, reunindo
+as fases internas, e `metro_bh_future.zip` separado para 2028–2031. Mudanças de calendário
+não exigem outro ZIP ou outra rota. As releases no GitHub guardarão revisões publicadas
+desses produtos. Recortes adicionais por período poderão ser adicionados depois.
+
+2024–2025 ficam para a próxima etapa, conforme resposta explícita do usuário.
+O experimento `202512` pretendia representar 2025 inteiro, mas foi desconsiderado
+na nova série. Seus arquivos e script serão preservados, sem servir de dependência.
+
+## Contexto e diagnóstico
+
+O gerador anterior tinha dois períodos fixos (`current` e `future`), compartilhava
+calendários e frequências entre linhas, recortava apenas a L2 e fixava `feed_version`
+em `1.0`. O nome da L2 dependia do nome do ZIP. O script ad hoc de 2025 apenas
+filtrava a L1 do feed atual e trocava suas datas, sem reconstruir a rede histórica.
+
+A migração preservará IDs de linhas, estações e plataformas. Viagens e shapes de
+`current` e `future` manterão seus namespaces; serviços serão separados por linha
+para permitir calendários distintos. Novas fases ganharão namespaces próprios.
+O código de tempos de parada e a análise de painéis já existentes serão preservados.
+
+## Conceitos de versão
+
+| Conceito | Exemplo | Significado |
+| --- | --- | --- |
+| Período/cenário | `assisted`, `future` | Rede e operação com hipóteses explícitas |
+| Vigência | 04/07/2026–30/09/2026 | Datas do serviço representado |
+| Release | `2026.12.18.1` | Edição do conjunto de produtos e de suas configurações |
+| Produto | `metro_bh.zip`, `metro_bh_future.zip` | Distribuição histórica/atual ou projetada |
+
+Uma correção histórica gera outra edição, mantendo a vigência do serviço corrigido.
+Uma edição finalizada não poderá ser substituída por conteúdo diferente. Salvar a
+configuração resolvida, fontes, código efetivo e inventário do ambiente: o commit
+sozinho não reproduz um build com alterações locais ainda não commitadas.
+
+## Períodos selecionados
+
+Datas inclusivas. Os períodos são configurações internas, não ZIPs obrigatórios.
+
+| Período | L1 | L2 |
+| --- | --- | --- |
+| 10/02–02/07/2026 | Novo Eldorado–Vilarinho, sem Nova Suíça | Ausente |
+| 03/07/2026 | Com Nova Suíça | Inauguração omitida no feed por decisão do usuário |
+| 04/07–30/09/2026 | Com Nova Suíça, calendário próprio | Nova Suíça–Amazonas; dias úteis, 09h–16h |
+| 01/10–31/10/2026 | Com Nova Suíça, calendário próprio | Nova Suíça–Amazonas; dias úteis, 05h15–23h |
+| 01/11/2026–31/12/2027 | Com Nova Suíça, calendário próprio | Nova Suíça–Amazonas; diária, 05h15–23h |
+| 01/01/2028–31/12/2031 | Com Nova Suíça | Projeção da L2 completa Nova Suíça–Barreiro |
+
+O usuário dispensou uma janela específica para a tarde da inauguração da L2 e
+pediu início em 04/07. Como essa data é sábado, a primeira operação representada
+será segunda-feira, **06/07**. A L1 inclui Nova Suíça desde 03/07, com horário regular
+modelado para o dia, sem reconstruir a hora exata da inauguração.
+
+As fases assistida e comercial parcial da L2 excluem os feriados de **07/09 e
+12/10/2026**, registrados em arquivo de exceções. Desde novembro, a L2 opera também
+em fins de semana e feriados. A L1 mantém suas hipóteses semanais herdadas nesta
+migração; não é uma reconstrução completa de todos os seus feriados históricos.
+
+## Fontes e interpretação
+
+Consultadas em 18/12/2026 e registradas em `data-raw/source_register.csv`:
+
+- [Governo de Minas: Novo Eldorado](https://www.mg.gov.br/pro-brumadinho/noticias/governo-de-minas-inaugura-estacao-novo-eldorado-do-metro-da-rmbh):
+  inauguração em 09/02/2026, abertura ao público em **10/02**, gratuidade em 10 e 11.
+  O primeiro feed começa em 10/02; a cobrança desde 12/02 decorre da gratuidade anunciada.
+- [Governo de Minas: Nova Suíça e Amazonas](https://www.mg.gov.br/planejamento/noticias/governo-de-minas-inaugura-estacoes-nova-suica-e-amazonas-da-linha-2-do-metro-marco-na-mobilidade-para-belo-horizonte):
+  inauguração e abertura gradual na tarde de 03/07, fase assistida até setembro,
+  ampliação em outubro e operação diária anunciada para novembro.
+- [Metrô BH: comunicado de 30/09](https://www.metrobh.com.br/metro-bh-inicia-operacao-comercial-na-estacao-amazonas-nesta-quinta-feira/):
+  confirma início comercial em **01/10**, dias úteis, 05h15–23h, sem fins de semana
+  e feriados em outubro; encerra a gratuidade em Amazonas.
+- [Comunicado do Metrô BH publicado pela ANPTrilhos em 30/10](https://anptrilhos.org.br/linha-2-do-metro-bh-inicia-operacao-comercial-plena/):
+  confirma operação diária desde **01/11**, 05h15–23h. Fechamentos pontuais às 22h
+  para testes foram identificados, mas excluídos por decisão expressa do usuário.
+- [Metrô BH: aviso de 06/11](https://www.metrobh.com.br/metro-bh-tera-operacao-especial-para-o-enem-e-mudancas-na-circulacao-dos-trens/):
+  corrobora atendimento da L2 no domingo 08/11, com intervalo de 15 minutos.
+- [Hoje em Dia, 21/09](https://www.hojeemdia.com.br/minas/proximas-tres-estac-es-da-linha-2-do-metro-de-bh-devem-ser-entregues-ate-o-fim-de-2027-1.1133867):
+  informa L1 em Nova Suíça diária desde a inauguração, inclusive feriados, no horário
+  regular; L2 inicial com intervalos aproximados de 15 minutos e fechamento em feriados.
+  É evidência jornalística e não um quadro operacional completo da concessionária.
+
+A rede de 2027 é uma extensão modelada, sujeita a atualização se outras estações
+abrirem. A conclusão até Barreiro é anunciada para 2028; **01/01/2028** é hipótese
+escolhida pelo usuário, não uma data oficial confirmada. O horizonte final de 2031
+mantém a configuração anterior. A [página da operadora de 2023](https://www.metrobh.com.br/saiba-sobre-o-futuro-metro-da-regiao-metropolitana-de-belo-horizonte/)
+indica operação até 2029 no cronograma contratual, sem substituir a consulta direta
+às versões do contrato e aditivos.
+
+Preservar velocidades comerciais de 39,5 km/h (L1) e 38 km/h (L2), parada intermediária
+de 30 s, posições estimadas das plataformas e tempos estimados de transferência.
+A L1 mantém frequências e janelas de pico do protótipo. A L2 inicial adota 15 minutos;
+a extensão dessa frequência para 2027 e a projeção de 2028 é hipótese explícita.
+Validação GTFS não comprova essas hipóteses operacionais.
+
+## Representação GTFS
+
+Manter `route_id` L1/L2. Separar `service_id` por linha e fase, com vigências e dias
+semanais em `calendar.txt` e exceções em `calendar_dates.txt`. Janelas de horário e
+frequências ficam vinculadas às viagens de cada serviço. Não aplicar as restrições
+da L2 à L1. Referência: [GTFS Schedule](https://gtfs.org/documentation/schedule/reference/).
+
+Mudanças de paradas e terminais usam variantes de viagens e shapes: L1 sem/com
+Nova Suíça; L2 parcial/completa. Os terminais específicos ficam nos destinos das
+viagens. O nome estático da L2 deve servir a todo o horizonte do produto.
+Nenhuma viagem atende estação antes da vigência correspondente. Referências de
+paradas, pais e transferências serão auditadas; atributos conflitantes de um ID
+compartilhado interrompem a consolidação.
+
+Não representar fechamentos pontuais de manutenção/reforma nesta série. Para
+2024–2025, investigar fases prolongadas de redução de velocidade e via singela;
+a indicação de via singela sozinha não determina velocidade ou frequência.
+
+## Arquivos e pipeline targets
+
+| Arquivo | Responsabilidade |
+| --- | --- |
+| `R/service_spec.R` | Períodos, rede ativa e hipóteses por linha/fase |
+| `R/release_spec.R` | Edição, dois produtos e limitações |
+| `R/geometry.R`, `R/network.R` | Preparação e seleção de geometrias e estações |
+| `R/feed.R`, `R/audit.R` | Tabelas, consolidação e auditoria |
+| `R/release.R` | Escrita, verificações, manifesto e proteção das edições |
+| `R/build_gtfs.R`, `_targets.R` | Entrada de execução e grafo de dependências |
+| `data-raw/calendars/service_exceptions.csv` | Exceções de serviço identificadas |
+| `renv.lock` | Versões de R e dependências transitivas |
+
+```{mermaid}
+flowchart TD
+  A[Mapas e extrato OSM] --> B[Rede preparada]
+  C[Configurações dos períodos] --> D[Geometria por período]
+  B --> D
+  C --> E[Serviços por linha e período]
+  F[Exceções de calendário] --> E
+  D --> G[Tabelas por período]
+  E --> G
+  D --> H[Diagnósticos espaciais por período]
+  G --> I[Feed principal de 2026 a 2027]
+  G --> J[Feed futuro de 2028 a 2031]
+  I --> K[Auditorias e testes]
+  J --> K
+  H --> K
+  K --> L[Pacote local de release]
+  M[Fontes, código e ambiente] --> L
+```
+
+Usar targets de arquivo para mapas, exceções, ZIPs, TXT, GPKG, relatórios e lockfile.
+A rede preparada depende das plataformas e fontes, não de frequências ou calendários.
+As configurações de geometria são separadas das configurações de serviço. Ramificar
+por período e consolidar em targets próprios para os dois produtos.
+
+`Rscript R/build_gtfs.R` continua como entrada e chama `targets::tar_make()`.
+Documentar `tar_manifest()`, `tar_outdated()` e execução parcial dos artefatos. O
+cache `_targets/` e a área `output/build/` são descartáveis e não entram no Git.
+
+Finalizar em `output/releases/<release_id>/`: incluir os dois ZIPs, tabelas,
+diagnósticos, auditorias, resultados de testes, configuração resolvida, inventário
+de ambiente, manifesto e SHA-256. Guardar cópias das fontes e do código efetivamente
+executados. Uma reconstrução idêntica pode restaurar arquivos ausentes; conteúdo
+diferente exige nova edição. Fixar timestamps de empacotamento para reprodução binária.
+
+## Etapas e critérios de aceite
+
+1. Preservar uma referência dos arquivos atuais e inventariar alterações locais.
+2. Extrair funções reutilizáveis, generalizar rede ativa e serviços por linha/fase.
+3. Implementar `{targets}`, os dois produtos e os testes de calendário por data.
+4. Comparar geometrias, estações e tempos com a referência. Documentar mudanças
+   intencionais de IDs de serviço, frequências da L2, metadados e calendários.
+5. Rodar `Rscript R/build_gtfs.R`, `python3 tests/check_feed.py` e testes R de
+   auditoria, parada, especificação e proteção de release.
+6. Inspecionar segmentos em CRS 31983, afastamentos e distâncias ordenadas;
+   conferir transições, feriados e independência entre as linhas.
+7. Verificar segunda execução sem refazer tarefas, alteração de frequência isolada
+   sem reconstruir geometrias e recuperação de arquivo de saída removido.
+8. Executar MobilityData, quando disponível, em datas representativas; registrar
+   versão, resultados e verificações não realizadas. Nunca reutilizar o resultado
+   do validador dos ZIPs antigos como evidência dos novos.
+9. Atualizar README, memória, backlog e relatório da execução efetiva. Preparar
+   artefatos locais para GitHub Releases, sem executar publicação nesta etapa.
+
+## Próxima etapa
+
+Reconstruir 2024–2025 apenas após identificar datas, trechos e efeitos operacionais
+das fases prolongadas de reforma. O estado da implementação e os resultados dos
+checks serão registrados em `quality_reports/2026-12-18_releases.md`.
+
+## Resultado da execução
+
+Implementação local concluída; ver relatório de verificação em
+`quality_reports/2026-12-18_releases.md`. O canônico MobilityData 6.0.0 foi obtido
+e executado com sucesso. Publicação no GitHub e reconstrução de 2024–2025 permanecem
+como próximas etapas. Nenhum código privado de referência foi copiado para o projeto.

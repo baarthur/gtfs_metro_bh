@@ -1,0 +1,186 @@
+{
+  "status": "completed",
+  "validator_version": "6.0.0",
+  "validator_sha256": "4f78d08a0b72a9ad1833a7cd979f701d1590590ff73f4224fb960dc8cc4014fd",
+  "results": [
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-02-10",
+      "notices": [
+        {
+          "code": "trip_coverage_not_active_for_next7_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "currentDate": "20260210",
+              "serviceWindowStartDate": "20261001",
+              "serviceWindowEndDate": "20271231"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-07-03",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 2,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            }
+          ]
+        },
+        {
+          "code": "trip_coverage_not_active_for_next7_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "currentDate": "20260703",
+              "serviceWindowStartDate": "20261001",
+              "serviceWindowEndDate": "20271231"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-07-06",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 3,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "nova_suica_L1_weekday"
+            },
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            }
+          ]
+        },
+        {
+          "code": "trip_coverage_not_active_for_next7_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "currentDate": "20260706",
+              "serviceWindowStartDate": "20261001",
+              "serviceWindowEndDate": "20271231"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-10-01",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 6,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "nova_suica_L1_weekday"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "assisted_L1_weekday"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "assisted_L1_weekend"
+            },
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "assisted_L2_weekday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-11-01",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 9,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 9,
+              "serviceId": "commercial_weekday_L1_weekend"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "commercial_weekday_L1_weekday"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "nova_suica_L1_weekday"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "assisted_L1_weekday"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "assisted_L1_weekend"
+            },
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "commercial_weekday_L2_weekday"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "assisted_L2_weekday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_future.zip",
+      "date": "2028-01-01",
+      "notices": []
+    }
+  ]
+}

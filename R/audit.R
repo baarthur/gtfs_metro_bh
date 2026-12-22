@@ -44,9 +44,19 @@ gtfs_audit <- function(tables) {
   bad_dates <- is.na(as.Date(tables$calendar$start_date, "%Y%m%d")) |
     is.na(as.Date(tables$calendar$end_date, "%Y%m%d")) |
     tables$calendar$start_date > tables$calendar$end_date
+  dates <- tables$calendar_dates
+  if (is.null(dates)) dates <- data.frame(service_id = character(), date = character(), exception_type = integer())
+  date_start <- tables$calendar$start_date[match(dates$service_id, tables$calendar$service_id)]
+  date_end <- tables$calendar$end_date[match(dates$service_id, tables$calendar$service_id)]
   checks <- c(
     stop_distance_outside_shape = sum(bad_distance),
     invalid_calendar_dates = sum(bad_dates),
+    duplicate_service_id = duplicates(tables$calendar, "service_id"),
+    orphan_calendar_exception = orphan(dates$service_id, tables$calendar$service_id),
+    duplicate_calendar_exception = duplicates(dates, c("service_id", "date")),
+    invalid_calendar_exception = sum(is.na(as.Date(dates$date, "%Y%m%d")) |
+                                      !dates$exception_type %in% c(1L, 2L)),
+    exception_outside_period = sum(is.na(date_start) | dates$date < date_start | dates$date > date_end),
     duplicate_stop_id = duplicates(s, "stop_id"),
     duplicate_trip_id = duplicates(t, "trip_id"),
     duplicate_route_id = duplicates(tables$routes, "route_id"),

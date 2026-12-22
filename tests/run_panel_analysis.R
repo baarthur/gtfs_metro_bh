@@ -1,0 +1,15 @@
+# Run from the project root after generating the static feed.
+source("R/panel_times.R")
+files <- list.files("data-raw/painel", pattern = "^round_.*[.]csv$", full.names = TRUE)
+stopifnot(length(files) > 0)
+stations <- read.csv("data-raw/painel/stations.csv", colClasses = "character", fileEncoding = "UTF-8") |>
+  mutate(order = as.integer(order)
+  )
+observations <- map(files, read_panel_round) |> list_rbind()
+details <- panel_segments(observations, stations, panel_distances())
+summary <- summarise_panel(details)
+dir.create("output/panel_analysis", recursive = TRUE, showWarnings = FALSE)
+write.csv(details, "output/panel_analysis/pairs.csv", row.names = FALSE, fileEncoding = "UTF-8")
+write.csv(summary, "output/panel_analysis/summary.csv", row.names = FALSE, fileEncoding = "UTF-8")
+print(details |> count(usable, terminal, name = "pairs"))
+print(summary, n = Inf)
