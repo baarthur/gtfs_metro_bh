@@ -7,5 +7,9 @@ output/releases/** -text -whitespace
 # HTML renderizado inclui bibliotecas de terceiros; não aplicar lint de whitespace.
 quality_reports/plans/*.html -whitespace
 
+# HTML fica fora das estatísticas, mesmo se adicionado explicitamente ao Git.
+*.html linguist-detectable=false
+*.htm linguist-detectable=false
+
 # Diagnósticos históricos preservam os bytes documentados em SHA256SUMS.
 quality_reports/validation/** -text -whitespace

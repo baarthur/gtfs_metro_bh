@@ -14,6 +14,10 @@ __pycache__/
 .pytest_cache/
 *.py[cod]
 
+# Relatórios HTML renderizados ficam apenas localmente; manter fontes e JSONs.
+*.html
+*.htm
+
 # Ferramentas baixadas e experimentos locais (fontes de testes continuam no Git).
 /tools/*.jar
 /tests/local/
