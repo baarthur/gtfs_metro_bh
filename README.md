@@ -1,11 +1,13 @@
 # GTFS Metrô BH
 
-Feed GTFS de estudo para as linhas 1 e 2 do Metrô de Belo Horizonte. Os cenários são projeções não oficiais.
+Feed GTFS de estudo para as linhas 1 e 2 do Metrô de Belo Horizonte. Os cenários são reconstruções e projeções não oficiais.
 
 ## Períodos e produtos
 
 | Período | L1 | L2 Nova Suíça–Amazonas |
 | --- | --- | --- |
+| 01/01 a 31/12/2024 | Eldorado–Vilarinho, fases documentadas de reforma | Ausente |
+| 01/01 a 31/12/2025 | Eldorado–Vilarinho, fases documentadas de reforma | Ausente |
 | 10/02 a 02/07/2026 | Novo Eldorado–Vilarinho, sem Nova Suíça | Ausente |
 | 03/07/2026 | Nova Suíça passa a integrar a L1 | Dia da inauguração omitido na L2 por decisão de modelagem |
 | 04/07 a 30/09/2026 | Com Nova Suíça | Dias úteis, 09h–16h; primeiro serviço no dia 06/07 |
@@ -13,6 +15,7 @@ Feed GTFS de estudo para as linhas 1 e 2 do Metrô de Belo Horizonte. Os cenári
 | 01/11/2026 a 31/12/2027 | Com Nova Suíça | Diária, 05h15–23h; 2027 estende a rede modelada |
 | 01/01/2028 a 31/12/2031 | Com Nova Suíça | **Projeção** da L2 completa Nova Suíça–Barreiro |
 
+`output/metro_bh_2024.zip` e `output/metro_bh_2025.zip` contêm os históricos anuais.
 `output/metro_bh.zip` reúne os serviços de **2026–2027** em um feed, com calendários
 por linha/fase. `output/metro_bh_future.zip` contém **somente a projeção de 2028–2031**.
 A data exata de 01/01/2028 é uma hipótese; as fontes anunciam conclusão em 2028.
@@ -23,7 +26,22 @@ A configuração está em `R/service_spec.R`; a edição e os produtos estão em
 `R/release_spec.R`. A operação assistida e outubro excluem os feriados de
 07/09 e 12/10/2026 registrados em `data-raw/calendars/service_exceptions.csv`.
 Fechamentos pontuais de obras e manutenção foram dispensados pelo usuário.
-As fases prolongadas de reforma de 2024–2025 serão investigadas em outra etapa.
+Os históricos usam as fases do [inventário de evidências](quality_reports/2026-12-22_evidencias_2024_2025.md).
+As regras executáveis e hipóteses ficam em `R/service_spec.R`; a construção está
+em `R/historical_feed.R`. Planos diários idênticos compartilham `service_id` e são
+ativados apenas nas datas de `calendar_dates`; não se somam exceções ao plano base.
+Sábados têm pico matinal, enquanto domingos/feriados têm serviço habitual de
+15 minutos. O calendário nacional e de BH é aplicado à linha como hipótese;
+pontos facultativos não viram feriados automaticamente.
+
+Nos trechos com baldeação obrigatória, as viagens terminam e recomeçam na estação
+de troca. Extras são padrões parciais, com partidas estimadas e retorno simétrico
+assumido. Em julho/2025, integral de 12 minutos mais extra de 20 resulta em média
+agregada de 7,5 minutos no trecho reforçado, com espaçamento variável. Os históricos
+usam `frequencies.exact_times=1` para expressar a grade estimada, sem afirmar que
+ela foi observada. A velocidade comercial permanece 39,5 km/h; mudanças apenas
+de plataforma são ignoradas. Nas lacunas, usa-se o serviço habitual como hipótese,
+sem reconstruir todos os incidentes, eventos ou manutenções dos dois anos.
 
 ## Reproduzir
 
@@ -45,9 +63,10 @@ python3 tests/check_feed.py
 ```
 
 A entrada chama `{targets}` e executa a auditoria, testes de serviços por data e os
-testes R. O pipeline prepara as geometrias, ramifica os períodos, consolida os dois
+testes R. O pipeline prepara as geometrias, ramifica os períodos, consolida os quatro
 produtos e cria `output/releases/<release_id>/`. O pacote inclui os ZIPs, tabelas,
-segmentos por período em GPKG, auditorias, relatório dos testes, manifesto,
+segmentos por período em GPKG, diagnóstico da oferta histórica por trecho/data,
+auditorias, relatório dos testes, manifesto,
 `SHA256SUMS`, configuração resolvida, inventário de ambiente e cópias do código/fontes.
 As fontes preservam a atribuição OSM e dos mapas do autor.
 
@@ -73,6 +92,10 @@ curl -L --fail -o tools/gtfs-validator-v6.0.0.jar https://github.com/MobilityDat
 ```
 
 Os relatórios HTML/JSON e `notices.csv` ficam em `output/build/mobilitydata/`.
+HTMLs e pastas auxiliares de preview ficam apenas localmente; a edição inclui
+JSONs e logs da validação, sem HTMLs ou scripts de experimentos legados.
+O caminho local de entrada registrado pelo validador é convertido em URI relativa
+ao projeto; os achados da validação são preservados.
 O target bloqueia erros e preserva todos os avisos para revisão. Se o JAR estiver ausente,
 registra `not_run` no relatório e no pacote; essa condição não equivale a validação
 externa aprovada. Após colocar o JAR nesse caminho, a próxima execução o detecta

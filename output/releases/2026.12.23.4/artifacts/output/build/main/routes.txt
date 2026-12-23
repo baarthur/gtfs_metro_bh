@@ -1,0 +1,3 @@
+"route_id","agency_id","route_short_name","route_long_name","route_type","route_color"
+"L1","metro_bh","1","Novo Eldorado - Vilarinho",1,"EC780A"
+"L2","metro_bh","2","Linha 2 do Metrô BH",1,"2B1975"

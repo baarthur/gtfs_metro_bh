@@ -1,0 +1,21 @@
+source_id,published_date,publisher,title,url,source_type,accessed_date,notes
+S01,2024-08-07,Estado de Minas,Anúncio de intervenções de 10 a 18/08,https://www.em.com.br/gerais/2024/08/6915178-metro-de-bh-vai-circular-com-intervalos-maiores-durante-9-dias-veja-datas.html,reportagem,2026-12-22,
+S02,2024-08-16,Estado de Minas,Conclusão antecipada e operação de 16 a 18/08,https://www.em.com.br/gerais/2024/08/6921685-revitalizacao-do-metro-de-bh-chega-ao-fim-e-horarios-voltam-ao-normal.html,reportagem,2026-12-22,
+S03,2024-09-16,Hoje em Dia,Central com plataforma única durante obras,https://www.hojeemdia.com.br/geral/revitalizac-o-do-metro-de-bh-apenas-uma-plataforma-na-estac-o-central-vai-receber-passageiros-1.1030714?amp=1,reportagem,2026-12-22,
+S04,2024-10-08,Estado de Minas,Alterações de 11 a 20/10 e velocidade reduzida,https://www.em.com.br/gerais/2024/10/6960570-metro-bh-por-causa-de-obras-trens-terao-novos-horarios.html,reportagem,2026-12-22,
+S05,2024-11-08,Estado de Minas,Primeiro anúncio de 14 a 24/11,https://www.em.com.br/gerais/2024/11/6984123-metro-de-bh-tera-baldeacao-e-intervalo-maior-entre-viagens-veja-detalhes.html,reportagem,2026-12-22,
+S06,2024-11-12,Estado de Minas,Detalhamento da reforma Santa Efigênia–Santa Tereza,https://www.em.com.br/gerais/2024/11/6987008-senta-e-espera-troca-de-trilhos-do-metro-aumenta-intervalo-entre-viagens.html,reportagem,2026-12-22,Diverge de S05 sobre início: noite de 14/11 versus 14h.
+S07,2024-12-03,Por Dentro de Minas,Mudanças nas plataformas de 06 a 16/12,https://pordentrodeminas.com.br/noticias/gerais/2024/12/metro-bh-altera-fluxo-de-passageiros-nas-estacoes-santa-tereza-e-santa-efigenia/,reportagem,2026-12-22,
+S08,2024-12-31,BHAZ,Operação de 04 a 12/01/2025,https://bhaz.com.br/noticias/aumento-intervalo-metro-bh/,reportagem,2026-12-22,
+S09,2025-01-21,Estado de Minas,Operação de 25/01 a 02/02,https://www.em.com.br/gerais/2025/01/7040620-intervalo-do-metro-de-bh-sera-maior-a-partir-do-proximo-fim-de-semana.html,reportagem,2026-12-22,
+S10,2025-03-21,Estado de Minas,Obras nos dias 22–23 e noites de 24–28/03,https://www.em.com.br/gerais/2025/03/7090404-obras-no-metro-bh-ampliam-intervalos-entre-as-viagens-a-partir-desta-sexta.html,reportagem,2026-12-22,
+S11,2025-04-07,Via Trolebus,Intervenções noturnas de 07 a 11/04,https://viatrolebus.com.br/2025/04/metro-bh-altera-intervalo-para-obras/,reportagem,2026-12-22,
+S12,2025-05-31,BHAZ,Obras Santa Tereza–Horto de 31/05 a 08/06,https://bhaz.com.br/noticias/bh/metro-bh-intervalo-obras/,reportagem,2026-12-22,
+S13,2025-06-23,ANPTrilhos / Metrô BH,Operação de 28/06 a 06/07,https://anptrilhos.org.br/metro-bh-altera-operacao-de-28-de-junho-a-6-de-julho/,reproducao_comunicado,2026-12-22,Texto atribuído à operadora; não é confirmação independente de execução.
+S14,2025-07-18,BHAZ,Anúncio da fase de 19 a 27/07,https://bhaz.com.br/noticias/bh/obras-revitalizacao-metro-bh-operacao-julho/,reportagem,2026-12-22,
+S15,2025-07-21,Hoje em Dia,Operação durante a fase Horto–Santa Inês,https://www.hojeemdia.com.br/minas/trens-do-metro-de-bh-circulam-com-intervalos-de-12-minutos-nesta-segunda-1.1075998,reportagem,2026-12-22,Relato contemporâneo em 21/07; não comprova cada viagem do período.
+S16,2025-08-25,Rádio MIX BH,Obras noturnas de 25 a 29/08,https://radiomixfmbh.com.br/metro-de-bh-tera-alteracoes-na-operacao-entre-25-e-29-de-agosto/,reportagem,2026-12-22,
+S17,,Por Dentro de Minas,Sinalização: noites de 08 a 14/09,https://pordentrodeminas.com.br/noticias/gerais/2025/09/obras-no-metro-de-bh-alteram-intervalos-entre-os-trens-veja-datas-e-horarios/,reportagem,2026-12-22,Data exata de publicação não extraída; período operacional explícito no corpo.
+S18,2025-09-29,Metrô BH,Anúncio da operação de 04 a 21/10,https://www.metrobh.com.br/metro-bh-altera-operacao-para-viabilizar-as-obras-da-linha-2/,primaria,2026-12-22,
+S19,2025-10-10,Metrô BH,Atualização para 13 a 19/10,https://www.metrobh.com.br/atualizacao-metro-bh-altera-operacao-para-viabilizar-as-obras-da-linha-2/,primaria,2026-12-22,
+S20,2025-11-17,BHAZ,Operação de 17 a 23/11,https://bhaz.com.br/noticias/bh/metro-bh-chega-a-22-minutos-durante-semana/,reportagem,2026-12-22,

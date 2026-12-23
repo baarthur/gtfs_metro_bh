@@ -1,0 +1,200 @@
+{
+  "release": {
+    "release_id": "2026.12.23.4",
+    "feeds": {
+      "historical_2024": {
+        "zip_name": "metro_bh_2024.zip",
+        "periods": [],
+        "description": "Reconstrução modelada de 2024, Eldorado–Vilarinho"
+      },
+      "historical_2025": {
+        "zip_name": "metro_bh_2025.zip",
+        "periods": [],
+        "description": "Reconstrução modelada de 2025, Eldorado–Vilarinho"
+      },
+      "main": {
+        "zip_name": "metro_bh.zip",
+        "periods": ["l1_only", "nova_suica", "assisted", "commercial_weekday", "current"],
+        "description": "Reconstrução modelada de 2026 e extensão da rede até dezembro de 2027"
+      },
+      "future": {
+        "zip_name": "metro_bh_future.zip",
+        "periods": "future",
+        "description": "Projeção não oficial da L2 completa desde 01/01/2028 até 2031"
+      }
+    },
+    "limitations": ["Feed não oficial. Tempos, plataformas e transferências são estimativas.", "A L2 é representada desde 04/07/2026; primeiro serviço em 06/07 (dias úteis).", "2026 em diante: não representa fechamentos pontuais de obras/manutenção.", "2026 em diante: L1 mantém frequências modeladas herdadas; não reconstrói todas as exceções de feriados.", "2027 estende a rede selecionada; 01/01/2028 é hipótese de abertura da L2 completa.", "2024–2025: fases documentadas e serviço habitual como hipótese nas lacunas; não é histórico completo.", "Históricos: extras/retornos e partidas estimados; julho/2025 usa 7,5 minutos como média agregada, não espaçamento uniforme.", "Históricos: velocidade comercial assumida de 39,5 km/h, sem reduções históricas adicionais.", "Feriados históricos: calendário BH/nacional aplicado à linha como hipótese; sem tratar pontos facultativos como feriados."]
+  },
+  "service": {
+    "historical": {
+      "years": [2024, 2025],
+      "default_service": "Habitual BH, assumed where evidence is absent",
+      "extra_returns": "Estimated symmetric service; not an observed timetable"
+    },
+    "periods": [
+      {
+        "label": "l1_only",
+        "start_date": "20260210",
+        "end_date": "20260702",
+        "l1_nvs": false,
+        "l2_mode": "none",
+        "l2_headway_secs": 900,
+        "nature": "historical_model"
+      },
+      {
+        "label": "nova_suica",
+        "start_date": "20260703",
+        "end_date": "20260703",
+        "l1_nvs": true,
+        "l2_mode": "none",
+        "l2_headway_secs": 900,
+        "nature": "historical_model"
+      },
+      {
+        "label": "assisted",
+        "start_date": "20260704",
+        "end_date": "20260930",
+        "l1_nvs": true,
+        "l2_mode": "assisted",
+        "l2_headway_secs": 900,
+        "nature": "historical_model"
+      },
+      {
+        "label": "commercial_weekday",
+        "start_date": "20261001",
+        "end_date": "20261031",
+        "l1_nvs": true,
+        "l2_mode": "weekday",
+        "l2_headway_secs": 900,
+        "nature": "historical_model"
+      },
+      {
+        "label": "current",
+        "start_date": "20261101",
+        "end_date": "20271231",
+        "l1_nvs": true,
+        "l2_mode": "daily",
+        "l2_headway_secs": 900,
+        "nature": "historical_and_projection"
+      },
+      {
+        "label": "future",
+        "start_date": "20280101",
+        "end_date": "20311231",
+        "l1_nvs": true,
+        "l2_mode": "full",
+        "l2_headway_secs": 900,
+        "nature": "projection"
+      }
+    ],
+    "routes": [
+      {
+        "route_id": "L1",
+        "route_short_name": "1",
+        "route_long_name": "Novo Eldorado - Vilarinho",
+        "route_color": "EC780A",
+        "speed_kmh": 39.5,
+        "speed_source": "Model assumption inherited from the BH prototype"
+      },
+      {
+        "route_id": "L2",
+        "route_short_name": "2",
+        "route_long_name": "Linha 2 do Metrô BH",
+        "route_color": "2B1975",
+        "speed_kmh": 38,
+        "speed_source": "Model assumption inherited from the BH prototype"
+      }
+    ],
+    "dwell_secs": 30,
+    "dwell_source": "Hipótese de modelagem para paradas intermediárias",
+    "windows": [
+      {
+        "day": "weekday",
+        "start_time": "05:15:00",
+        "end_time": "06:00:00",
+        "headway_secs": 900,
+        "source": "Model assumption inherited from the BH prototype"
+      },
+      {
+        "day": "weekday",
+        "start_time": "06:00:00",
+        "end_time": "08:30:00",
+        "headway_secs": 450,
+        "source": "Model assumption inherited from the BH prototype"
+      },
+      {
+        "day": "weekday",
+        "start_time": "08:30:00",
+        "end_time": "16:30:00",
+        "headway_secs": 900,
+        "source": "Model assumption inherited from the BH prototype"
+      },
+      {
+        "day": "weekday",
+        "start_time": "16:30:00",
+        "end_time": "19:00:00",
+        "headway_secs": 450,
+        "source": "Model assumption inherited from the BH prototype"
+      },
+      {
+        "day": "weekday",
+        "start_time": "19:00:00",
+        "end_time": "23:00:00",
+        "headway_secs": 900,
+        "source": "Model assumption inherited from the BH prototype"
+      },
+      {
+        "day": "weekend",
+        "start_time": "05:15:00",
+        "end_time": "23:00:00",
+        "headway_secs": 900,
+        "source": "Model assumption inherited from the BH prototype"
+      }
+    ],
+    "platforms": [
+      {
+        "stop_id": "NVS_L1_0",
+        "platform_code": "1",
+        "side": 1,
+        "offset_m": -4
+      },
+      {
+        "stop_id": "NVS_L1_1",
+        "platform_code": "2",
+        "side": 2,
+        "offset_m": 4
+      },
+      {
+        "stop_id": "NVS_L2_0",
+        "platform_code": "3",
+        "side": 1,
+        "offset_m": -12
+      },
+      {
+        "stop_id": "NVS_L2_1",
+        "platform_code": "4",
+        "side": 2,
+        "offset_m": 12
+      }
+    ],
+    "transfers": {
+      "same_side_secs": 30,
+      "other_side_secs": 60,
+      "source": "Estimated from the user sketch and OSM station area"
+    }
+  },
+  "exceptions": [
+    {
+      "route_id": "L2",
+      "date": "20260907",
+      "exception_type": 2,
+      "description": "Independência do Brasil — sem atendimento na fase assistida"
+    },
+    {
+      "route_id": "L2",
+      "date": "20261012",
+      "exception_type": 2,
+      "description": "Nossa Senhora Aparecida — sem atendimento na fase comercial parcial"
+    }
+  ]
+}

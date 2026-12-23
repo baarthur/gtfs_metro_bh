@@ -17,6 +17,7 @@ __pycache__/
 # Relatórios HTML renderizados ficam apenas localmente; manter fontes e JSONs.
 *.html
 *.htm
+/quality_reports/**/*_files/
 
 # Ferramentas baixadas e experimentos locais (fontes de testes continuam no Git).
 /tools/*.jar

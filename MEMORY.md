@@ -26,6 +26,12 @@
   2024–2025 ficam para a próxima etapa, investigando fases prolongadas de via
   singela e velocidade reduzida. O experimento `202512` (intenção: 2025 inteiro)
   foi desconsiderado como fonte, preservando seus arquivos.
+- Em 22/12/2026, o usuário autorizou levantar evidências para 2024–2025.
+  Inventário em `data-raw/historical_service/`: 59 regras e 20 fontes; leitura em
+  `quality_reports/2026-12-22_evidencias_2024_2025.md`. Não é calendário completo.
+  Preservar revisões (agosto/2024 e outubro/2025), conflitos de início e frequências
+  agregadas dos extras. Via singela não sustenta velocidade nem atraso deduzido.
+  Geração histórica e hipóteses para lacunas continuam pendentes.
 - Distribuição definida: GitHub. A execução local gera edição versionada com os
   dois produtos, fontes/código efetivos, configuração, ambiente e checksums;
   conteúdo diferente exige outro `release_id`. Não publica nem faz commit.
@@ -42,3 +48,32 @@
   histórico mesmo antigos. Scripts reproduzíveis e fixtures seguem versionáveis;
   experiências ficam em `tests/local/` e saídas em `output/local/`. Diagnósticos
   anteriores ao targets foram arquivados em `quality_reports/validation/legacy_before_targets/`.
+
+- Em 23/12/2026, para 2024–2025, o usuário priorizou intervalos e dispensou
+  mudanças apenas de plataforma. Exceções pontuais podem usar `calendar_dates`;
+  diferenças pequenas de início não justificam pesquisa extensa. Aceitas as
+  hipóteses de datas e pico no adendo do plano de evidências. Pesquisa adicional
+  sobre lentidão registrada em `travel_time_evidence.csv`, sem velocidade
+  histórica calibrada. O usuário autorizou extras parciais com partidas estimadas
+  para reproduzir a oferta por trecho e decidiu manter a velocidade assumida da
+  L1 (39,5 km/h), sem reduções históricas adicionais. Documentar as estimativas e
+  conferir a oferta agregada para evitar duplicação.
+
+- Em 23/12/2026, implementados `metro_bh_2024.zip` e `metro_bh_2025.zip`,
+  integrados ao `{targets}` e à edição local `2026.12.23.4`. Rede histórica com
+  19 estações, sem NEL/NVS/L2; regras em `R/service_spec.R`. Planos diários
+  ativados por `calendar_dates`, incluindo sábados e feriados assumidos de BH.
+  Extras e retornos usam grade estimada (`exact_times=1`). Julho/2025 combina
+  integral de 12 min e extra de 20 min: 7,5 min como média, não espaçamento fixo.
+  Fases com baldeação exigem viagens separadas. Tempos mantêm 39,5 km/h.
+  Verificação cobre 731 dias e 38 casos específicos nos dois sentidos;
+  MobilityData 6.0.0 passou em 48 datas/planos sem erros. Há avisos temporais.
+  Principal/futuro mantêm todas as tabelas operacionais anteriores; só muda a
+  versão em `feed_info`. Relatório: `quality_reports/2026-12-23_feeds_historicos.md`.
+
+- A limpeza de HTML foi enviada em `d42ee1f`. Na entrega histórica para GitHub,
+  snapshots novos excluem HTMLs e o experimento `R/write_feed_2025.R`; JSONs/logs
+  mantêm os achados e usam URI de entrada relativa, sem caminho pessoal local.
+  Somente a edição `2026.12.23.4` foi selecionada para o commit dos históricos;
+  snapshots intermediários permanecem locais. A mensagem de release está em
+  `quality_reports/releases/2026.12.23.4.md`; publicação de release não autorizada.

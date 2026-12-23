@@ -1,0 +1,66 @@
+---
+title: "Tabela de evidências operacionais de 2024–2025"
+date: 2026-12-22
+status: COMPLETED
+lang: pt-BR
+---
+
+## Objetivo
+
+Levantar evidências para reconstruir os feeds históricos de 2024 e 2025:
+rede atendida, fases de reforma, janelas, frequências, baldeações e serviços
+parciais. Pesquisa autorizada pelo usuário, sem gerar feeds nesta etapa.
+
+## Método e escopo
+
+Priorizar comunicados da operadora e confrontar anúncios com notícias de execução,
+encerramento ou antecipação. Usar imprensa contemporânea quando a fonte primária
+não estiver disponível. Distinguir fonte primária, reprodução e reportagem.
+Datas anunciadas não serão tratadas automaticamente como operação comprovada.
+O foco são fases prolongadas e padrões recorrentes; intervenções curtas entram
+como contexto ou evidência pontual, sem tornar o levantamento uma lista exaustiva
+de todos os fins de semana e operações especiais dos dois anos.
+
+## Entregas
+
+- Tabela CSV em `data-raw/historical_service/`, com IDs, datas, trecho, dias,
+  horários, intervalos, baldeação, fonte, status e lacunas.
+- Registro das fontes consultadas, com URL e data de publicação/consulta.
+- Relatório em `quality_reports/`, com leitura resumida, conflitos e cobertura.
+
+## Etapas
+
+1. Inventariar fontes e mudanças relevantes em cada ano.
+2. Ler textos completos e desdobrar regras por faixa/dias/trecho.
+3. Registrar divergências e datas efetivas quando houver confirmação posterior.
+4. Conferir chaves, datas, intervalos e referências da tabela, sem preencher lacunas
+   com velocidades ou tempos de espera deduzidos apenas da indicação de via singela.
+5. Atualizar memória, backlog e log. Sem alterar geração, releases ou arquivos
+   preexistentes; nenhum commit ou publicação está autorizado nesta etapa.
+
+## Resultado
+
+Entregues 59 regras, 20 fontes e relatório de 18 episódios, além das referências
+habituais. Conferidas integridade dos CSVs e referências. A cobertura anual ainda
+tem lacunas explícitas; pesquisa concluída para esta entrega não significa
+calendários históricos completos. Nenhum feed gerado ou commit realizado.
+
+
+## Decisões do usuário — 23/12/2026
+
+- Não prolongar pesquisa por diferenças pequenas de início; novembro/2024 pode
+  começar em 15/11. Aceitas as hipóteses de datas propostas: revisão de agosto/2024
+  desde 16/08 e anúncio original em 20–21/10/2025, após revisão de 13–19.
+- Priorizar intervalos, serviços e baldeações. Mudanças apenas de plataforma/via
+  não entram na modelagem. Usar `calendar_dates` para exceções pontuais.
+- Incluir fases prolongadas e alterações curtas já documentadas, sem pesquisa
+  exaustiva de manutenções. Conservar registros de plataforma como evidência.
+- Onde faltar janela de pico, usar pico habitual útil como hipótese. Em
+  outubro/2024, começar às 20h de 11/10, com fins de semana habituais.
+- Busca adicional sobre circulação lenta concluída em `travel_time_evidence.csv`.
+  O usuário decidiu manter a velocidade atualmente assumida para a L1 (39,5 km/h
+  em `R/service_spec.R`), como hipótese, sem calibrar reduções históricas.
+- O usuário autorizou incluir extras parciais durante obras com partidas
+  estimadas para reproduzir a oferta anunciada por trecho. Documentar a grade
+  como estimativa e conferir a oferta agregada, sem duplicar frequências.
+- Essas decisões orientam a implementação seguinte; não autorizam commit/push.

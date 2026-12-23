@@ -1,0 +1,59 @@
+---
+title: "Implementação dos feeds históricos 2024–2025"
+date: 2026-12-23
+status: COMPLETED
+lang: pt-BR
+---
+
+## Objetivo e autorização
+
+Executar a reconstrução autorizada pelo usuário: um ZIP anual de 2024 e outro de
+2025, L1 Eldorado–Vilarinho, calendários por fase e exceções em `calendar_dates`.
+Manter os produtos principal e futuro, os arquivos de origem e alterações locais
+preexistentes. Sem commit/push ou publicação.
+
+## Hipóteses aprovadas
+
+Velocidade comercial L1 de 39,5 km/h e paradas herdadas. Ignorar mudanças apenas
+de plataforma/via. Usar serviço habitual onde o inventário não registra mudança;
+trata-se de reconstrução parcial, não histórico observado completo. Não buscar
+exaustivamente manutenções nem resolver diferenças pequenas de data. Aplicar
+as decisões de fronteira/pico do plano de evidências. Extras parciais com partidas
+estimadas e oferta agregada conferida; retornos simétricos são hipótese explícita.
+
+Julho/2025: integral a cada 12 min e extra a cada 20 min produzem oferta média
+agregada de 7,5 min no trecho compartilhado, não espaçamento uniforme. Não somar
+extra a um serviço integral já configurado com frequência agregada.
+
+## Implementação
+
+1. Especificar regras anuais reutilizáveis em R, com referências ao inventário e
+   feriados locais como hipóteses explícitas, sem converter plataformas em oferta.
+2. Gerar padrões integrais/parciais, manter IDs das estações e shapes direcionais
+   cortados aos terminais históricos; agrupar planos diários idênticos e ativá-los
+   por `calendar_dates`. Não sobrepor planos base e excepcionais no mesmo dia.
+3. Integrar os produtos/diagnósticos/testes no `{targets}` e numa nova edição
+   local, preservando a edição finalizada anterior.
+4. Conferir todos os dias, fronteiras de fases, serviços parciais, baldeações,
+   frequências agregadas e tempos/distâncias. Testar ausência de estações novas.
+5. Executar `Rscript R/build_gtfs.R`, checker Python, auditorias e MobilityData.
+   Inspecionar relatórios por fases históricas, registrar resultados/limitações.
+6. Atualizar README, memória, backlog e log. Nenhum commit automático.
+
+
+## Resultado
+
+Dois históricos anuais gerados e integrados ao pipeline. Auditorias e testes
+passaram: 731 datas, 38 casos específicos, ambos os sentidos e cobertura de todos
+os segmentos. MobilityData 6.0.0: 48 validações (14 planos de 2024, 28 de 2025 e
+seis referências dos produtos existentes), sem erros; avisos temporais relatados.
+Edição final desta entrega: `2026.12.23.2`. A edição local inicial `.1` permanece
+preservada como snapshot anterior à documentação final/validação ampliada.
+Nenhuma publicação ou commit realizado.
+
+
+## Preparação para GitHub
+
+Após a exclusão de HTML, a edição selecionada para commit/push é
+`2026.12.23.4`, sem HTMLs ou experimento legado e com URIs relativas nos relatórios.
+Os snapshots locais anteriores não foram editados; ver plano de commit/release.

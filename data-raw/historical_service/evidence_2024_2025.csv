@@ -1,0 +1,60 @@
+evidence_id,episode_id,start_date,end_date,day_filter,time_window,service_segment,headway_secs,transfer,transfer_station,single_track_stations,source_ids,evidence_status,superseded_by,scope,notes
+E001,habitual,2024-09-16,2024-09-16,uteis,06:00-08:30;16:30-19:00,Eldorado–Vilarinho,450,nao_informado,,,S03,referencia,,referencia,Horário habitual citado; não estender automaticamente ao ano inteiro.
+E002,habitual,2024-09-16,2024-09-16,uteis,demais_horarios,Eldorado–Vilarinho,900,nao_informado,,,S03,referencia,,referencia,
+E003,habitual,2025-09-29,2025-09-29,sabado,06:00-08:30,Eldorado–Vilarinho,450,nao_informado,,,S18,referencia,,referencia,
+E004,habitual,2025-09-29,2025-09-29,sabado,apos_08:30,Eldorado–Vilarinho,900,nao_informado,,,S18,referencia,,referencia,
+E005,habitual,2025-09-29,2025-09-29,domingo;feriado,05:15-23:00,Eldorado–Vilarinho,900,nao_informado,,,S18,referencia,,referencia,Janela diária habitual 05:15–23:00. Frequência de sábado antes de 06h não explicitada.
+E006,2024_08,2024-08-10,2024-08-18,uteis_exceto_15/08,pico,Eldorado–Vilarinho,780,sim,Central,,S01,anunciado,2024_08_revisao desde 2024-08-16,fase,Fim anunciado em 18/08; não usar de 16 a 18/08.
+E007,2024_08,2024-08-10,2024-08-18,uteis_exceto_15/08,fora_pico,Eldorado–Vilarinho,1080,nao_informado,,,S01,anunciado,2024_08_revisao desde 2024-08-16,fase,
+E008,2024_08,2024-08-10,2024-08-18,sabado;domingo;15/08,dia_inteiro,Eldorado–Vilarinho,1200,nao,,,S01,anunciado,2024_08_revisao desde 2024-08-16,fase,
+E009,2024_08_revisao,2024-08-16,2024-08-16,data,pico,Eldorado–Vilarinho,600,nao,,,S02,corroborado_na_data,,fase,Obra Central–Santa Efigênia encerrada em 15/08; hora exata da transição desconhecida.
+E010,2024_08_revisao,2024-08-16,2024-08-16,data,fora_pico,Eldorado–Vilarinho,900,nao,,,S02,corroborado_na_data,,fase,
+E011,2024_08_revisao,2024-08-17,2024-08-17,data,dia_inteiro,Eldorado–Vilarinho,900,nao,,,S02,anunciado,,fase,
+E012,2024_08_revisao,2024-08-18,2024-08-18,data,06:30-08:30,Eldorado–Vilarinho,600,nao,,,S02,anunciado,,fase,Operação CNU; demais horários 15 minutos.
+E013,2024_08_revisao,2024-08-18,2024-08-18,data,demais_horarios,Eldorado–Vilarinho,900,nao,,,S02,anunciado,,fase,
+E014,2024_09,2024-09-20,2024-09-29,todos,desde_19:30_no_primeiro_dia,Eldorado–Vilarinho,,nao,,Central,S03,anunciado,,fase,Obras Central–Carlos Prates; intervalos habituais salvo sábados abaixo.
+E015,2024_09,2024-09-21,2024-09-28,sabado,dia_inteiro,Eldorado–Vilarinho,900,nao,,Central,S03,anunciado,,fase,
+E016,2024_10,2024-10-11,2024-10-20,nao_especificado,05:15-08:30;16:30-19:00,Eldorado–Vilarinho,720,nao,,Lagoinha–Central,S04,limite_pendente,,fase,"Texto anuncia faixa desde 11/10, mas obra começa às 20h; não resolver automaticamente a primeira data nem extensão do pico aos fins de semana."
+E017,2024_10,2024-10-11,2024-10-20,nao_especificado,08:30-16:30;19:00-23:00,Eldorado–Vilarinho,900,nao,,Lagoinha–Central,S04,limite_pendente,,fase,"Velocidade reduzida nos primeiros dias após reconstrução, sem valor nem datas precisas. Início anunciado às 20h de 11/10."
+E018,2024_11,2024-11-14,2024-11-24,uteis_exceto_15/11_e_20/11,pico,Eldorado–Vilarinho,780,sim,Santa Tereza,Santa Efigênia–Santa Tereza,S05;S06,limite_pendente,,fase,"S05: início 14/11 às 14h; S06: obra após fechamento de 14/11, serviço alterado de 15 a 24/11."
+E019,2024_11,2024-11-14,2024-11-24,uteis_exceto_15/11_e_20/11,fora_pico,Eldorado–Vilarinho,1200,nao,,,S05,limite_pendente,,fase,Conflito de início; manter 14/11 pendente.
+E020,2024_11,2024-11-15,2024-11-24,sabado;domingo;15/11;20/11,dia_inteiro,Eldorado–Vilarinho,1200,nao,,,S06,anunciado,,fase,
+E021,2024_12,2024-12-06,2024-12-16,todos,pico,Eldorado–Vilarinho,,nao,,Santa Tereza,S07,anunciado,,fase,Início às 20h de 06/12. Intervalos habituais exceto sábados; em vale também Santa Efigênia em via única.
+E022,2024_12,2024-12-07,2024-12-14,sabado,dia_inteiro,Eldorado–Vilarinho,900,nao,,Santa Tereza;Santa Efigênia no vale,S07,anunciado,,fase,
+E023,2025_01a,2025-01-04,2025-01-12,todos,05:15-23:00,Eldorado–Vilarinho,960,nao,,Santa Tereza;Santa Efigênia,S08,anunciado,,fase,Obras Central–Santa Efigênia; Central usa via do meio no sentido Vilarinho.
+E024,2025_01b,2025-01-25,2025-02-02,sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1440,nao,,Calafate;Carlos Prates;Lagoinha,S09,anunciado,,fase,
+E025,2025_01b,2025-01-25,2025-02-02,uteis,pico,Central–Eldorado,960,sim,Carlos Prates,Lagoinha,S09,anunciado,,fase,Fonte não explicita as horas do pico.
+E026,2025_01b,2025-01-25,2025-02-02,uteis,pico,Vilarinho–Central,480,nao_informado,,,S09,anunciado,,fase,Oferta agregada com destinos Central e Eldorado; frequência individual dos padrões não informada.
+E027,2025_01b,2025-01-25,2025-02-02,uteis,fora_pico,Eldorado–Vilarinho,960,sim,Carlos Prates,Lagoinha,S09,anunciado,,fase,
+E028,2025_03,2025-03-22,2025-03-22,data,05:15-23:00,Eldorado–Vilarinho,1200,nao,,Carlos Prates,S10,anunciado,,contexto_pontual,
+E029,2025_03,2025-03-23,2025-03-23,data,05:15-23:00,Eldorado–Vilarinho,1320,nao,,Calafate;Carlos Prates;Lagoinha,S10,anunciado,,contexto_pontual,
+E030,2025_03,2025-03-24,2025-03-28,uteis,21:00-23:00,Eldorado–Vilarinho,1380,nao,,Primeiro de Maio;Waldomiro Lobo;Floramar,S10,anunciado,,contexto_pontual,
+E031,2025_04,2025-04-07,2025-04-11,uteis,20:00-23:00,Eldorado–Vilarinho,1380,nao,,Minas Shopping;São Gabriel;Primeiro de Maio,S11,anunciado,,contexto_pontual,
+E032,2025_05,2025-05-31,2025-06-08,uteis,06:00-08:30;16:30-19:00,Eldorado–Vilarinho,660,nao,,Horto,S12,anunciado,,fase,Obras Santa Tereza–Horto.
+E033,2025_05,2025-05-31,2025-06-08,uteis,fora_pico,Eldorado–Vilarinho,1500,nao,,Horto;Santa Tereza;Santa Efigênia,S12,anunciado,,fase,
+E034,2025_05,2025-05-31,2025-06-08,sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1500,nao,,Horto;Santa Tereza;Santa Efigênia,S12,anunciado,,fase,
+E035,2025_06,2025-06-28,2025-07-06,sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1440,nao,,,S13,anunciado,,fase,
+E036,2025_06,2025-06-28,2025-07-06,uteis,pico,Vilarinho–Horto,900,sim,Horto,Santa Tereza,S13,anunciado,,fase,Baldeação nos dois sentidos; horas do pico não explicitadas.
+E037,2025_06,2025-06-28,2025-07-06,uteis,pico,Eldorado–Santa Efigênia,450,nao_informado,,,S13,anunciado,,fase,Oferta agregada: destinos Santa Efigênia e Horto. Não confundir com frequência de cada padrão.
+E038,2025_06,2025-06-28,2025-07-06,uteis,pico,Santa Efigênia–Horto,900,sim,Horto,Santa Tereza,S13,anunciado,,fase,
+E039,2025_06,2025-06-28,2025-07-06,uteis,fora_pico,Eldorado–Vilarinho,1440,nao,,,S13,anunciado,,fase,
+E040,2025_07,2025-07-19,2025-07-27,sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1440,nao,,Santa Inês,S14,anunciado,,fase,
+E041,2025_07,2025-07-21,2025-07-25,uteis,pico,Eldorado–Vilarinho,720,nao,,Santa Inês,S14;S15,corroborado_na_data,,fase,Corroborado em 21/07; horas do pico não explicitadas nas fontes selecionadas.
+E042,2025_07,2025-07-21,2025-07-25,uteis,pico,Eldorado–Central,450,nao_informado,,,S14;S15,corroborado_na_data,,fase,Oferta agregada com extras. Não inferir partida regular a cada 450 s de cada padrão.
+E043,2025_07,2025-07-21,2025-07-25,uteis,fora_pico,Eldorado–Vilarinho,1440,nao,,Santa Inês;Santa Tereza;Horto,S14;S15,corroborado_na_data,,fase,
+E044,2025_08,2025-08-25,2025-08-29,uteis,20:00-23:00,Eldorado–Vilarinho,1080,nao,,Santa Inês;José Cândido,S16,anunciado,,contexto_pontual,
+E045,2025_09,2025-09-08,2025-09-14,todos,20:00-23:00,Eldorado–Vilarinho,1080,nao_informado,,Santa Inês;José Cândido,S17,anunciado,,contexto_pontual,
+E046,2025_10_inicial,2025-10-04,2025-10-21,sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1080,nao,,,S18,anunciado,2025_10_revisao em 18 e 19/10,fase,
+E047,2025_10_inicial,2025-10-04,2025-10-21,uteis,pico,Eldorado–Calafate;Calafate–Vilarinho,900,sim,Calafate,Gameleira,S18,anunciado,2025_10_revisao de 13 a 17/10,fase,Vigência em 20–21/10 ainda não corroborada; não presumir cancelamento pela atualização.
+E048,2025_10_inicial,2025-10-04,2025-10-21,uteis,pico,Vilarinho–Central,450,nao_informado,,,S18,anunciado,2025_10_revisao de 13 a 17/10,fase,Oferta agregada com extras.
+E049,2025_10_inicial,2025-10-04,2025-10-21,uteis,fora_pico,Eldorado–Vilarinho,1080,nao,,,S18,anunciado,2025_10_revisao de 13 a 17/10,fase,
+E050,2025_10_revisao,2025-10-13,2025-10-17,uteis,05:15-08:30;16:30-19:00,Eldorado–Calafate;Calafate–Vilarinho,900,sim,Calafate,Gameleira;Santa Inês,S19,anunciado,,fase,Substitui regras sobrepostas de S18; 20–21/10 não esclarecidos.
+E051,2025_10_revisao,2025-10-13,2025-10-17,uteis,05:15-08:30;16:30-19:00,Vilarinho–Central,450,nao_informado,,,S19,anunciado,,fase,Oferta agregada com extras.
+E052,2025_10_revisao,2025-10-13,2025-10-17,uteis,08:30-16:30;19:00-23:00,Eldorado–Vilarinho,1260,nao,,Gameleira;Santa Inês,S19,anunciado,,fase,
+E053,2025_10_revisao,2025-10-18,2025-10-19,sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1080,nao,,,S19,anunciado,,fase,
+E054,2025_11,2025-11-17,2025-11-17,data,20:00-23:00,Eldorado–Vilarinho,1380,nao,,Santa Tereza;Horto;Santa Inês,S20,anunciado,,fase,
+E055,2025_11,2025-11-18,2025-11-18,data,20:00-23:00,Eldorado–Vilarinho,1320,nao,,Horto;Santa Inês;José Cândido,S20,anunciado,,fase,
+E056,2025_11,2025-11-19,2025-11-23,uteis_exceto_20/11,05:15-08:30;16:30-19:00,Eldorado–Vilarinho,1320,condicional,Central,,S20,anunciado,,fase,Baldeação para quem usa extra Eldorado–Central e continua em direção a Vilarinho; não obrigatória em todo trem.
+E057,2025_11,2025-11-19,2025-11-23,uteis_exceto_20/11,05:15-08:30;16:30-19:00,Eldorado–Central,660,condicional,Central,,S20,anunciado,,fase,Oferta agregada com extras; destinos além de Central exigem troca se embarque no extra.
+E058,2025_11,2025-11-19,2025-11-23,uteis_exceto_20/11,fora_pico,Eldorado–Vilarinho,1320,nao,,Horto;Santa Inês;José Cândido,S20,anunciado,,fase,
+E059,2025_11,2025-11-20,2025-11-23,20/11;sabado;domingo,dia_inteiro,Eldorado–Vilarinho,1320,nao,,Horto;Santa Inês;José Cândido,S20,anunciado,,fase,

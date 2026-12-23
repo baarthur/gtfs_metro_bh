@@ -1,6 +1,9 @@
 # CSVs originais das coletas mantêm os bytes usados no manifesto SHA-256.
 data-raw/painel/round_*.csv -text whitespace=cr-at-eol
 
+# Tabelas de evidências preservam os mesmos bytes usados nos snapshots.
+data-raw/historical_service/*.csv -text whitespace=cr-at-eol
+
 # Snapshots finalizados são imutáveis, inclusive suas convenções de whitespace.
 output/releases/** -text -whitespace
 

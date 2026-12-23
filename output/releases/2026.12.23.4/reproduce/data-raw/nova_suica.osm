@@ -1,0 +1,56 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<osm version="0.6" generator="osmium/1.19.1">
+  <node id="4062490425" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9248876" lon="-43.9809108"/>
+  <node id="4062490426" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9248787" lon="-43.9812286"/>
+  <node id="4062490428" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.924943" lon="-43.9805112"/>
+  <node id="4062490430" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9249679" lon="-43.9731493"/>
+  <node id="4062490432" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9250401" lon="-43.9799197"/>
+  <node id="4062490435" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9252952" lon="-43.9735737"/>
+  <node id="4062490439" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9254342" lon="-43.9738424"/>
+  <node id="4062490442" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.925563" lon="-43.9741309"/>
+  <node id="4062490444" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9256525" lon="-43.9743898"/>
+  <node id="4062490447" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9257034" lon="-43.9758754"/>
+  <node id="4062490448" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9257211" lon="-43.9746869"/>
+  <node id="4062490451" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9257538" lon="-43.9749749"/>
+  <node id="4062490452" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9257583" lon="-43.9752974"/>
+  <node id="4062490453" version="1" timestamp="2016-03-15T22:50:17Z" uid="51045" user="Geogast" changeset="37858638" lat="-19.9257385" lon="-43.9755676"/>
+  <node id="12214028261" version="6" timestamp="2025-11-30T22:26:49Z" uid="22017704" user="eduysh" changeset="175333782" lat="-19.9247904" lon="-43.9796841">
+    <tag k="addr:city" v="Belo Horizonte"/>
+    <tag k="addr:street" v="Rua Juscelino Barbosa"/>
+    <tag k="addr:suburb" v="Calafate"/>
+    <tag k="internet_access" v="yes"/>
+    <tag k="name" v="Estação Nova Suíça"/>
+    <tag k="network" v="Linha 1;Linha 2"/>
+    <tag k="operator" v="MetrôBH"/>
+    <tag k="public_transport" v="station"/>
+    <tag k="railway" v="station"/>
+    <tag k="station" v="subway"/>
+    <tag k="subway" v="yes"/>
+    <tag k="wikidata" v="Q65162470"/>
+    <tag k="wikipedia" v="pt:Estação Nova Suíça"/>
+  </node>
+  <node id="13328318435" version="1" timestamp="2025-11-24T14:41:13Z" uid="22017704" user="eduysh" changeset="175070062" lat="-19.9251224" lon="-43.9794178"/>
+  <way id="403955211" version="6" timestamp="2025-11-24T14:41:13Z" uid="22017704" user="eduysh" changeset="175070062">
+    <nd ref="4062490430"/>
+    <nd ref="4062490435"/>
+    <nd ref="4062490439"/>
+    <nd ref="4062490442"/>
+    <nd ref="4062490444"/>
+    <nd ref="4062490448"/>
+    <nd ref="4062490451"/>
+    <nd ref="4062490452"/>
+    <nd ref="4062490453"/>
+    <nd ref="4062490447"/>
+    <nd ref="13328318435"/>
+    <nd ref="4062490432"/>
+    <nd ref="4062490428"/>
+    <nd ref="4062490425"/>
+    <nd ref="4062490426"/>
+    <tag k="electrified" v="contact_line"/>
+    <tag k="gauge" v="1600"/>
+    <tag k="name" v="MetroBH Linha 1"/>
+    <tag k="railway" v="subway"/>
+    <tag k="railway:preferred_direction" v="forward"/>
+    <tag k="tracks" v="1"/>
+  </way>
+</osm>

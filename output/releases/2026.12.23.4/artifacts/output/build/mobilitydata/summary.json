@@ -1,0 +1,2065 @@
+{
+  "status": "completed",
+  "validator_version": "6.0.0",
+  "validator_sha256": "4f78d08a0b72a9ad1833a7cd979f701d1590590ff73f4224fb960dc8cc4014fd",
+  "results": [
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-01-01",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-01-02",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-01-06",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-08-10",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-08-12",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-08-16",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 2,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-08-17",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 3,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-08-18",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 4,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-09-21",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 5,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2024_08"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-10-11",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 6,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2024_08"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2024_09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-10-14",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 7,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2024_10"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2024_08"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2024_09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-11-15",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 8,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2024_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2024_11"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2024_08"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2024_09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-11-18",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 8,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2024_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2024_11"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2024_08"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2024_09"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2024.zip",
+      "date": "2024-12-07",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 10,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2024_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2024_11"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2024_05"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2024_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2024_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2024_08"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2024_12"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2024_13"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "h2024_04"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2024_09"
+            }
+          ]
+        },
+        {
+          "code": "feed_expiration_date30_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 2,
+              "currentDate": "20241207",
+              "feedEndDate": "20241231",
+              "suggestedExpirationDate": "20250106"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-01-01",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-01-02",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-01-04",
+      "notices": []
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-01-18",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-01-25",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-01-27",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-03-22",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 3,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-03-23",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 4,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-03-24",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 5,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-04-07",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 6,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-05-31",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 7,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-06-02",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 7,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-06-28",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 9,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-06-30",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 9,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-07-19",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 11,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-07-21",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 11,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-08-25",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 13,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-09-08",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 14,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-09-13",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 15,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-09-14",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 16,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-10-04",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 17,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-10-06",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 17,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-10-13",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 18,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 22,
+              "serviceId": "h2025_21"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-10-18",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 19,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 22,
+              "serviceId": "h2025_21"
+            },
+            {
+              "csvRowNumber": 24,
+              "serviceId": "h2025_23"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-11-17",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 21,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 22,
+              "serviceId": "h2025_21"
+            },
+            {
+              "csvRowNumber": 23,
+              "serviceId": "h2025_22"
+            },
+            {
+              "csvRowNumber": 24,
+              "serviceId": "h2025_23"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 25,
+              "serviceId": "h2025_24"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-11-18",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 22,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 22,
+              "serviceId": "h2025_21"
+            },
+            {
+              "csvRowNumber": 23,
+              "serviceId": "h2025_22"
+            },
+            {
+              "csvRowNumber": 24,
+              "serviceId": "h2025_23"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 25,
+              "serviceId": "h2025_24"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 26,
+              "serviceId": "h2025_25"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-11-19",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 23,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 22,
+              "serviceId": "h2025_21"
+            },
+            {
+              "csvRowNumber": 23,
+              "serviceId": "h2025_22"
+            },
+            {
+              "csvRowNumber": 24,
+              "serviceId": "h2025_23"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 25,
+              "serviceId": "h2025_24"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 26,
+              "serviceId": "h2025_25"
+            },
+            {
+              "csvRowNumber": 27,
+              "serviceId": "h2025_26"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_2025.zip",
+      "date": "2025-11-20",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 23,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 11,
+              "serviceId": "h2025_10"
+            },
+            {
+              "csvRowNumber": 12,
+              "serviceId": "h2025_11"
+            },
+            {
+              "csvRowNumber": 13,
+              "serviceId": "h2025_12"
+            },
+            {
+              "csvRowNumber": 18,
+              "serviceId": "h2025_17"
+            },
+            {
+              "csvRowNumber": 19,
+              "serviceId": "h2025_18"
+            },
+            {
+              "csvRowNumber": 20,
+              "serviceId": "h2025_19"
+            },
+            {
+              "csvRowNumber": 14,
+              "serviceId": "h2025_13"
+            },
+            {
+              "csvRowNumber": 15,
+              "serviceId": "h2025_14"
+            },
+            {
+              "csvRowNumber": 16,
+              "serviceId": "h2025_15"
+            },
+            {
+              "csvRowNumber": 17,
+              "serviceId": "h2025_16"
+            },
+            {
+              "csvRowNumber": 21,
+              "serviceId": "h2025_20"
+            },
+            {
+              "csvRowNumber": 22,
+              "serviceId": "h2025_21"
+            },
+            {
+              "csvRowNumber": 23,
+              "serviceId": "h2025_22"
+            },
+            {
+              "csvRowNumber": 24,
+              "serviceId": "h2025_23"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "h2025_06"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "h2025_07"
+            },
+            {
+              "csvRowNumber": 9,
+              "serviceId": "h2025_08"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "h2025_09"
+            },
+            {
+              "csvRowNumber": 25,
+              "serviceId": "h2025_24"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "h2025_03"
+            },
+            {
+              "csvRowNumber": 26,
+              "serviceId": "h2025_25"
+            },
+            {
+              "csvRowNumber": 27,
+              "serviceId": "h2025_26"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "h2025_05"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-02-10",
+      "notices": [
+        {
+          "code": "trip_coverage_not_active_for_next7_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "currentDate": "20260210",
+              "serviceWindowStartDate": "20261001",
+              "serviceWindowEndDate": "20271231"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-07-03",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 2,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            }
+          ]
+        },
+        {
+          "code": "trip_coverage_not_active_for_next7_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "currentDate": "20260703",
+              "serviceWindowStartDate": "20261001",
+              "serviceWindowEndDate": "20271231"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-07-06",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 3,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "nova_suica_L1_weekday"
+            },
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            }
+          ]
+        },
+        {
+          "code": "trip_coverage_not_active_for_next7_days",
+          "severity": "WARNING",
+          "totalNotices": 1,
+          "sampleNotices": [
+            {
+              "currentDate": "20260706",
+              "serviceWindowStartDate": "20261001",
+              "serviceWindowEndDate": "20271231"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-10-01",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 6,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 4,
+              "serviceId": "nova_suica_L1_weekday"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "assisted_L1_weekday"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "assisted_L1_weekend"
+            },
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "assisted_L2_weekday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh.zip",
+      "date": "2026-11-01",
+      "notices": [
+        {
+          "code": "expired_calendar",
+          "severity": "WARNING",
+          "totalNotices": 9,
+          "sampleNotices": [
+            {
+              "csvRowNumber": 9,
+              "serviceId": "commercial_weekday_L1_weekend"
+            },
+            {
+              "csvRowNumber": 8,
+              "serviceId": "commercial_weekday_L1_weekday"
+            },
+            {
+              "csvRowNumber": 4,
+              "serviceId": "nova_suica_L1_weekday"
+            },
+            {
+              "csvRowNumber": 5,
+              "serviceId": "assisted_L1_weekday"
+            },
+            {
+              "csvRowNumber": 6,
+              "serviceId": "assisted_L1_weekend"
+            },
+            {
+              "csvRowNumber": 2,
+              "serviceId": "l1_only_L1_weekday"
+            },
+            {
+              "csvRowNumber": 3,
+              "serviceId": "l1_only_L1_weekend"
+            },
+            {
+              "csvRowNumber": 10,
+              "serviceId": "commercial_weekday_L2_weekday"
+            },
+            {
+              "csvRowNumber": 7,
+              "serviceId": "assisted_L2_weekday"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "product": "metro_bh_future.zip",
+      "date": "2028-01-01",
+      "notices": []
+    }
+  ]
+}

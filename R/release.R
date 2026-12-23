@@ -80,7 +80,8 @@ run_feed_checks <- function(feed_files, test_files) {
     python = c("python3", "tests/check_feed.py"),
     audit = c("Rscript", "tests/test_audit.R"),
     dwell = c("Rscript", "tests/test_dwell.R"),
-    scenarios = c("Rscript", "tests/test_scenarios.R")
+    scenarios = c("Rscript", "tests/test_scenarios.R"),
+    historical = c("python3", "tests/check_historical.py")
   )
   results <- lapply(checks, function(command) {
     log <- system2(command[1], command[-1], stdout = TRUE, stderr = TRUE)
@@ -168,6 +169,13 @@ run_mobilitydata <- function(jar_files, product_files, spec, release) {
     return(summary_path)
   }
   cases <- dplyr::bind_rows(lapply(release$feeds, function(product) {
+    if (!length(product$periods)) {
+      calendar_path <- file.path("output/build", sub("metro_bh_", "historical_", sub("[.]zip$", "", product$zip_name)), "calendar_dates.txt")
+      stopifnot(calendar_path %in% product_files)
+      dates <- utils::read.csv(calendar_path, colClasses = "character")
+      first <- vapply(split(dates$date, dates$service_id), min, "")
+      return(data.frame(product = product$zip_name, date = format(as.Date(first, "%Y%m%d"), "%Y-%m-%d")))
+    }
     periods <- spec$periods[match(product$periods, spec$periods$label), ]
     dates <- as.Date(periods$start_date, "%Y%m%d")
     for (i in seq_len(nrow(periods))) {
@@ -177,6 +185,7 @@ run_mobilitydata <- function(jar_files, product_files, spec, release) {
     }
     data.frame(product = product$zip_name, date = format(dates, "%Y-%m-%d"))
   }))
+  validation_paths <- character()
   results <- lapply(seq_len(nrow(cases)), function(i) {
     case <- cases[i, ]
     output <- file.path(root, paste(sub("[.]zip$", "", case$product), case$date, sep = "_"))
@@ -186,6 +195,13 @@ run_mobilitydata <- function(jar_files, product_files, spec, release) {
                                 "-o", output, "-svu", "-c", "BR", "-d", case$date), stdout = log, stderr = log)
     report_path <- file.path(output, "report.json")
     if (status != 0L || !file.exists(report_path)) stop("MobilityData failed: ", log)
+    # Canonical reports expose the local input URI; retain it as a portable
+    # project-relative URI without changing validation findings.
+    source_uri <- paste0("file://", normalizePath("."), "/")
+    for (path in c(report_path, log)) {
+      content <- readLines(path, warn = FALSE)
+      writeLines(gsub(source_uri, "file:./", content, fixed = TRUE), path, useBytes = TRUE)
+    }
     report <- jsonlite::read_json(report_path, simplifyVector = FALSE)
     if (is.null(report$summary) || is.null(report$notices)) stop("Unexpected MobilityData report: ", report_path)
     system_errors <- jsonlite::read_json(file.path(output, "system_errors.json"))
@@ -194,6 +210,10 @@ run_mobilitydata <- function(jar_files, product_files, spec, release) {
     if (any(vapply(notices, function(n) identical(n$severity, "ERROR"), logical(1)))) {
       stop("MobilityData reported errors: ", report_path)
     }
+    files <- list.files(output, recursive = TRUE, full.names = TRUE)
+    # HTML previews remain local; portable JSON/logs carry the validation record.
+    files <- files[!grepl("[.]html?$", files, ignore.case = TRUE)]
+    validation_paths <<- c(validation_paths, files)
     list(product = case$product, date = case$date, notices = notices)
   })
   jsonlite::write_json(list(status = "completed", validator_version = "6.0.0",
@@ -210,5 +230,5 @@ run_mobilitydata <- function(jar_files, product_files, spec, release) {
     }))
   }))
   utils::write.csv(notices, file.path(root, "notices.csv"), row.names = FALSE, na = "")
-  list.files(root, recursive = TRUE, full.names = TRUE)
+  c(summary_path, file.path(root, "notices.csv"), validation_paths)
 }

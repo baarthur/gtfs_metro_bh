@@ -1,0 +1,13 @@
+"from_stop_id","to_stop_id","transfer_type","min_transfer_time"
+"NVS_L1_1","NVS_L1_0",2,60
+"NVS_L1_0","NVS_L1_1",2,60
+"NVS_L2_0","NVS_L1_0",2,30
+"NVS_L2_1","NVS_L1_0",2,60
+"NVS_L2_0","NVS_L1_1",2,60
+"NVS_L2_1","NVS_L1_1",2,30
+"NVS_L1_0","NVS_L2_0",2,30
+"NVS_L1_1","NVS_L2_0",2,60
+"NVS_L2_1","NVS_L2_0",2,60
+"NVS_L1_0","NVS_L2_1",2,60
+"NVS_L1_1","NVS_L2_1",2,30
+"NVS_L2_0","NVS_L2_1",2,60

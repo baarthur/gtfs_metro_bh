@@ -1,0 +1,27 @@
+---
+title: "Preparar commit e mensagem da edição histórica"
+date: 2026-12-23
+status: COMPLETED
+lang: pt-BR
+---
+
+Usuário autorizou commit e push da última versão; a criação/publicação de uma
+GitHub Release não foi solicitada. Preparar texto revisável de release.
+
+1. Preservar experimentos e mudanças preexistentes; selecionar código, evidências,
+   documentação, testes, quatro ZIPs e somente a última edição finalizada.
+2. Adequar o snapshot à exclusão de HTML já solicitada: preservar JSON/logs e não
+   incluir experimentos R antigos. Criar nova edição, sem editar snapshots prévios.
+3. Executar build, checker Python, auditorias, MobilityData e conferir checksums
+   do conteúdo realmente selecionado pelo Git. Procurar dados privados/segredos.
+4. Preparar mensagem de release com produtos, mudanças e limites essenciais.
+5. Revisar escopo staged, commitar e enviar a main sem reescrever histórico.
+
+
+## Verificação e escopo final
+
+Edição `2026.12.23.4`: 241 checksums conferidos, sem HTMLs, experimentos legados ou
+caminhos pessoais de entrada nos relatórios. O build e os testes locais passaram;
+48 casos MobilityData sem erros. Texto de release preparado em
+`quality_reports/releases/2026.12.23.4.md`. Não criar tag nem publicar release.
+Snapshots intermediários e modificações legadas preexistentes ficam locais.
